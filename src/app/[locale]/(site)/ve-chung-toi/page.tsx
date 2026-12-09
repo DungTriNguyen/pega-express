@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { AppLocale } from "@/i18n/routing";
-import { site } from "@/shared/config/site";
 import { PageHeader, ResponsiveImage, Section, WingDivider } from "@/shared/ui";
 import { buildMetadata } from "@/shared/lib/seo";
-import { formatDate } from "@/shared/lib/utils";
 import { PageCrumbs } from "../_lib/crumbs";
 import { loadImages } from "../_lib/page-data";
 
@@ -27,20 +25,6 @@ export default async function AboutPage({ params }: Props) {
   const t = await getTranslations();
   const images = await loadImages(locale);
   const photo = images.find((i) => i.id === "company") ?? images[0]!;
-  const facts: [string, string][] = [
-    [t("pages.about.legalName"), site.legalName],
-    [t("pages.about.intlName"), site.internationalName],
-    [t("pages.about.taxId"), site.taxId],
-    [t("pages.about.founded"), formatDate(site.foundingDate, locale)],
-    [t("pages.about.representative"), site.representative],
-    [
-      t("pages.about.operating"),
-      `${site.operatingAddress.street}, ${site.operatingAddress.ward}, ${locale === "vi" ? site.operatingAddress.city : site.operatingAddress.cityEn}`,
-    ],
-    [t("pages.about.registered"), site.registeredAddress],
-    [t("pages.about.phone"), site.phone.display],
-    [t("pages.about.email"), site.email],
-  ];
   return (
     <>
       <PageHeader
@@ -55,17 +39,11 @@ export default async function AboutPage({ params }: Props) {
         }
       />
       <Section>
-        <div className="grid gap-12 lg:grid-cols-2">
+        <div className="grid items-center gap-12 lg:grid-cols-2">
           <div>
-            <h2 className="font-display text-display-md font-bold uppercase">{t("pages.about.facts")}</h2>
-            <dl className="mt-6 divide-y divide-border border-y border-border">
-              {facts.map(([k, v]) => (
-                <div key={k} className="grid gap-1 py-3 sm:grid-cols-[12rem_1fr]">
-                  <dt className="font-mono text-xs tracking-wider text-muted uppercase">{k}</dt>
-                  <dd className="font-medium">{v}</dd>
-                </div>
-              ))}
-            </dl>
+            <h2 className="font-display text-display-md font-bold uppercase">{t("pages.about.mission")}</h2>
+            <p className="mt-5 max-w-prose text-lg">{t("pages.about.missionText")}</p>
+            <p className="mt-4 max-w-prose text-muted">{t("pages.about.approach")}</p>
           </div>
           <figure>
             <ResponsiveImage
@@ -84,7 +62,7 @@ export default async function AboutPage({ params }: Props) {
         <div className="mt-10 grid gap-10 md:grid-cols-3">
           {(
             [
-              ["mission", "missionText"],
+              ["support", "supportText"],
               ["vision", "visionText"],
               ["story", "storyText"],
             ] as const
