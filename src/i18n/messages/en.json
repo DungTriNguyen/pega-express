@@ -60,7 +60,10 @@
     "tabQuote": "Quote",
     "tabTrack": "Track",
     "label": "Shipping label",
-    "awb": "Air waybill"
+    "awb": "Air waybill",
+    "scopeLabel": "Shipping scope",
+    "scopeInternational": "International",
+    "scopeDomestic": "Domestic"
   },
   "trust": {
     "title": "Facts you can verify",
@@ -195,15 +198,60 @@
     },
     "empty": "Enter destination and weight to see an estimate."
   },
+  "domestic": {
+    "from": "From",
+    "to": "To",
+    "chooseCity": "Choose",
+    "swap": "Swap origin and destination",
+    "anywhere": "VIETNAM",
+    "weight": "Weight (kg)",
+    "service": "Service",
+    "services": {
+      "documents": "Documents",
+      "general": "General",
+      "valuable": "Valuables",
+      "frozen": "Frozen"
+    },
+    "submit": "Get a domestic quote",
+    "note": "Same-day or within-24h delivery by air. Pega quotes each route during business hours.",
+    "draftNote": "Domestic express: {from} → {to} · {service}",
+    "errors": {
+      "missing_route": "Please choose a destination city.",
+      "same_city": "Destination must differ from origin.",
+      "invalid_weight": "Enter a weight greater than 0."
+    },
+    "cities": {
+      "hcm": {
+        "name": "HCMC",
+        "label": "HCMC"
+      },
+      "han": {
+        "name": "Hanoi",
+        "label": "HANOI"
+      },
+      "dad": {
+        "name": "Da Nang",
+        "label": "DA NANG"
+      },
+      "hph": {
+        "name": "Hai Phong",
+        "label": "HAI PHONG"
+      },
+      "vca": {
+        "name": "Can Tho",
+        "label": "CAN THO"
+      }
+    }
+  },
   "tracking": {
     "title": "Track a shipment",
-    "subtitle": "Enter the waybill number Pega Express sent you. We detect the carrier and open its official tracking page.",
+    "subtitle": "Enter the waybill number Pega Express sent you, international or domestic. We detect the type of number and open the right tracking page.",
     "label": "Waybill number",
     "placeholder": "e.g. 1234567890",
     "submit": "Track",
-    "detected": "Detected: {carrier}",
+    "detected": "International · {carrier}",
     "chooseCarrier": "This number may belong to several carriers — choose one:",
-    "notRecognized": "We couldn't recognise the carrier from this number.",
+    "notRecognized": "We couldn't match this number to an international carrier. If it's a Pega Express domestic number, send it to us on Zalo and we'll check it for you.",
     "openOfficial": "Open {carrier} tracking",
     "askZalo": "Send the number on Zalo for help",
     "errorEmpty": "Please enter a waybill number.",
@@ -216,7 +264,8 @@
       "4": "Customs cleared at destination",
       "5": "Out for delivery / delivered"
     },
-    "timelineNote": "Detailed status is shown on the carrier's site. Direct tracking on the Pega Express website will come once systems are connected."
+    "timelineNote": "Detailed status is shown on the carrier's site. Direct tracking on the Pega Express website will come once systems are connected.",
+    "domesticDetected": "This is a Pega Express domestic express number. Send it to us on Zalo for an instant status update."
   },
   "testimonials": {
     "eyebrow": "Customer reviews",

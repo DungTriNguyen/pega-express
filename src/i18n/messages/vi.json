@@ -60,7 +60,10 @@
     "tabQuote": "Báo giá",
     "tabTrack": "Tra cứu",
     "label": "Nhãn gửi hàng",
-    "awb": "Số vận đơn"
+    "awb": "Số vận đơn",
+    "scopeLabel": "Phạm vi gửi hàng",
+    "scopeInternational": "Quốc tế",
+    "scopeDomestic": "Nội địa"
   },
   "trust": {
     "title": "Thông tin có thể kiểm chứng",
@@ -195,15 +198,60 @@
     },
     "empty": "Nhập nước đến và cân nặng để xem giá dự kiến."
   },
+  "domestic": {
+    "from": "Từ",
+    "to": "Đến",
+    "chooseCity": "Chọn",
+    "swap": "Đổi chiều điểm đi và điểm đến",
+    "anywhere": "VIỆT NAM",
+    "weight": "Cân nặng (kg)",
+    "service": "Dịch vụ",
+    "services": {
+      "documents": "Chứng từ",
+      "general": "Hàng thường",
+      "valuable": "Hàng giá trị",
+      "frozen": "Đông lạnh"
+    },
+    "submit": "Nhận báo giá nội địa",
+    "note": "Giao trong ngày hoặc trong 24h bằng đường bay. Pega báo giá theo tuyến trong giờ làm việc.",
+    "draftNote": "Hỏa tốc nội địa: {from} → {to} · {service}",
+    "errors": {
+      "missing_route": "Vui lòng chọn thành phố đến.",
+      "same_city": "Điểm đến phải khác điểm đi.",
+      "invalid_weight": "Nhập cân nặng lớn hơn 0."
+    },
+    "cities": {
+      "hcm": {
+        "name": "TP.HCM",
+        "label": "HCM"
+      },
+      "han": {
+        "name": "Hà Nội",
+        "label": "HÀ NỘI"
+      },
+      "dad": {
+        "name": "Đà Nẵng",
+        "label": "ĐÀ NẴNG"
+      },
+      "hph": {
+        "name": "Hải Phòng",
+        "label": "HẢI PHÒNG"
+      },
+      "vca": {
+        "name": "Cần Thơ",
+        "label": "CẦN THƠ"
+      }
+    }
+  },
   "tracking": {
     "title": "Tra cứu vận đơn",
-    "subtitle": "Nhập mã vận đơn Pega Express gửi cho bạn. Hệ thống nhận diện hãng và mở trang tra cứu chính thức.",
+    "subtitle": "Nhập mã vận đơn Pega Express gửi cho bạn, quốc tế hay nội địa đều được. Hệ thống tự nhận diện loại mã và mở trang tra cứu phù hợp.",
     "label": "Mã vận đơn",
     "placeholder": "VD: 1234567890",
     "submit": "Tra cứu",
-    "detected": "Nhận diện: {carrier}",
+    "detected": "Mã quốc tế · {carrier}",
     "chooseCarrier": "Mã này có thể thuộc nhiều hãng — chọn hãng:",
-    "notRecognized": "Chưa nhận diện được hãng từ mã này.",
+    "notRecognized": "Chưa nhận diện được hãng quốc tế từ mã này. Nếu đây là mã nội địa Pega Express, bạn gửi mã qua Zalo để được tra giúp.",
     "openOfficial": "Mở trang tra cứu {carrier}",
     "askZalo": "Gửi mã qua Zalo để được tra giúp",
     "errorEmpty": "Vui lòng nhập mã vận đơn.",
@@ -216,7 +264,8 @@
       "4": "Thông quan tại nước đến",
       "5": "Đang giao / đã giao"
     },
-    "timelineNote": "Trạng thái chi tiết hiển thị trên trang của hãng vận chuyển. Tra cứu trực tiếp trên website Pega Express sẽ có khi kết nối hệ thống."
+    "timelineNote": "Trạng thái chi tiết hiển thị trên trang của hãng vận chuyển. Tra cứu trực tiếp trên website Pega Express sẽ có khi kết nối hệ thống.",
+    "domesticDetected": "Đây là mã hỏa tốc nội địa của Pega Express. Gửi mã qua Zalo để được báo trạng thái ngay."
   },
   "testimonials": {
     "eyebrow": "Cảm nhận khách hàng",

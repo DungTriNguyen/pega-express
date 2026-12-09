@@ -8,6 +8,7 @@ import { cn } from "@/shared/lib/utils";
 export function WaybillLabel({
   from = "SGN",
   to,
+  mark = "✈",
   number,
   title,
   className,
@@ -15,6 +16,8 @@ export function WaybillLabel({
 }: {
   from?: string;
   to: string;
+  /** Ký hiệu giữa điểm đi và điểm đến: ✈ quốc tế, ⚡ hỏa tốc nội địa */
+  mark?: string;
   number?: string;
   title?: string;
   className?: string;
@@ -28,10 +31,10 @@ export function WaybillLabel({
       )}
     >
       <div className="flex items-stretch justify-between border-b-2 border-charcoal-900 font-mono text-xs dark:border-charcoal-300/40">
-        <div className="flex items-center gap-2 px-3 py-2">
+        <div className="flex min-w-0 items-center gap-2 px-3 py-2">
           <span className="font-semibold tracking-widest">{from}</span>
           <span aria-hidden className="text-brand-strong">
-            ✈
+            {mark}
           </span>
           <span className="font-semibold tracking-widest">{to}</span>
         </div>

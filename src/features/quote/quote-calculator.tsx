@@ -62,6 +62,7 @@ export function QuoteCalculator({
 
   const goExact = () => {
     saveQuoteDraft({
+      service: "international",
       destination: destinationId,
       weightKg: Number(weight.replace(",", ".")) || undefined,
       dimensions: dims.l && dims.w && dims.h ? `${dims.l}x${dims.w}x${dims.h}` : undefined,

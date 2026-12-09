@@ -56,7 +56,9 @@ export function LeadForm({ destinations, privacySlug, zaloUrl, phoneHref, phoneD
     const applyDraft = () => {
       const draft = readQuoteDraft();
       if (!draft) return;
-      if (draft.destination) setValue("destination", draft.destination);
+      if (draft.service) setValue("service", draft.service);
+      if (draft.destination !== undefined) setValue("destination", draft.destination);
+      if (draft.note) setValue("note", draft.note);
       if (draft.weightKg) setValue("weightKg", draft.weightKg);
       if (draft.dimensions) setValue("dimensions", draft.dimensions);
       if (draft.goodsType) setValue("goodsType", draft.goodsType);

@@ -36,7 +36,11 @@ export function TrackingForm({
     try {
       const r = await provider.track(trimmed, locale);
       setResult(r);
-      track("track_search", { carrier: r.kind === "redirect" ? r.options.map((o) => o.carrier).join(",") : "none" });
+      track("track_search", {
+        carrier:
+          r.kind === "redirect" ? r.options.map((o) => o.carrier).join(",") : r.kind === "domestic" ? "pega" : "none",
+        scope: r.kind === "redirect" ? "international" : r.kind === "domestic" ? "domestic" : "unknown",
+      });
     } finally {
       setPending(false);
     }
@@ -100,6 +104,7 @@ export function TrackingForm({
         )}
         {result && result.kind !== "events" && (
           <div>
+            {result.kind === "domestic" && <p className="mb-2 text-sm text-muted">{t("domesticDetected")}</p>}
             {result.kind === "unrecognized" && <p className="mb-2 text-sm text-muted">{t("notRecognized")}</p>}
             <a
               href={zaloUrl}
