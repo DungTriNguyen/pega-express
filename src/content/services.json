@@ -17,18 +17,22 @@
       },
       "body": [
         {
-          "vi": "Pega Express gom hàng tại kho khu vực sân bay Tân Sơn Nhất và gửi theo chuyên tuyến tới 12 quốc gia. Bạn biết trước giá dự kiến, khối lượng tính cước và thời gian giao trước khi gửi.",
-          "en": "Pega Express consolidates parcels near Tan Son Nhat airport and ships on dedicated routes to 12 countries. You see the estimated price, chargeable weight and delivery time before you ship."
+          "vi": "Kết nối Việt Nam với 12 thị trường trọng điểm: Mỹ, Canada, Úc, Anh, Pháp, Đức, Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc, Malaysia và Singapore.",
+          "en": "Connecting Vietnam to 12 key markets: the US, Canada, Australia, the UK, France, Germany, Japan, South Korea, Taiwan, China, Malaysia and Singapore."
         },
         {
-          "vi": "Phù hợp gửi quà, thực phẩm khô, quần áo, hàng mẫu cho người thân, khách hàng hoặc đối tác ở nước ngoài.",
-          "en": "Ideal for gifts, dry food, clothing and samples for family, customers or partners abroad."
+          "vi": "Pega Express tiếp nhận và tập kết hàng hóa tại kho khu vực sân bay Tân Sơn Nhất, vận chuyển theo các tuyến chuyên biệt đến quốc gia đích. Khách hàng được tư vấn trước về giá cước dự kiến, cách tính trọng lượng và thời gian giao hàng.",
+          "en": "Pega Express receives and consolidates cargo near Tan Son Nhat Airport and ships it on dedicated routes. Customers get an estimated rate, an explanation of chargeable weight and an expected delivery time before shipping."
+        },
+        {
+          "vi": "Dịch vụ phù hợp gửi quà tặng, thực phẩm khô, quần áo, hàng mẫu và nhiều mặt hàng thông dụng khác đến người thân, khách hàng và đối tác ở nước ngoài.",
+          "en": "Send gifts, dry food, clothing, samples and other everyday goods to family, customers and partners abroad."
         }
       ],
       "points": [
         {
-          "vi": "Báo giá theo kg, có khối lượng quy đổi rõ ràng",
-          "en": "Per-kg quotes with transparent volumetric weight"
+          "vi": "Báo giá theo kg, minh bạch cách tính trọng lượng thực tế và quy đổi.",
+          "en": "Per-kilogram quotes with clear actual and volumetric weight calculations."
         },
         {
           "vi": "Mã tra cứu hành trình cho từng kiện",
@@ -52,31 +56,35 @@
         "en": "International frozen shipping"
       },
       "short": {
-        "vi": "Mỹ, Úc, Anh, Đức (EU), Hàn Quốc, Đài Loan. Miễn phí đóng gói đông lạnh.",
-        "en": "USA, Australia, UK, Germany (EU), Korea, Taiwan. Free frozen packing."
+        "vi": "Mỹ, Úc, Đức (EU), Hàn Quốc và Đài Loan. Miễn phí đóng gói đông lạnh.",
+        "en": "US, Australia, Germany (EU), South Korea and Taiwan. Free frozen packing."
       },
       "body": [
         {
-          "vi": "Tuyến đông lạnh cho hải sản, thực phẩm đông lạnh và bánh đông lạnh đi Mỹ, Úc, Anh, Đức (EU), Hàn Quốc và Đài Loan. Hàng được cấp đông -18°C ở cả hai đầu để giữ chất lượng suốt hành trình.",
-          "en": "A frozen route for seafood, frozen food and frozen cakes to the USA, Australia, the UK, Germany (EU), Korea and Taiwan. Goods are frozen at -18°C at both ends to keep quality throughout the journey."
+          "vi": "Pega Express nhận vận chuyển hải sản, thực phẩm và bánh đông lạnh đi quốc tế. Hàng hóa được bảo quản ở nhiệt độ -18°C theo quy trình phù hợp tại các khâu tiếp nhận và vận chuyển, giúp duy trì chất lượng sản phẩm trong suốt hành trình.",
+          "en": "Pega Express ships frozen seafood, food and baked goods internationally. Goods are kept at -18°C during receiving and transport according to the applicable handling process to maintain product quality in transit."
         },
         {
-          "vi": "Miễn phí đóng gói đông lạnh: thùng xốp, túi giữ nhiệt và túi gel giữ nhiệt. Mặt hàng nhận và điều kiện từng nước (ví dụ hải sản phải luộc chín đi Hàn, Đài) được tư vấn trước khi nhận hàng.",
-          "en": "Free frozen packing: styrofoam box, insulated bag and cold gel packs. Accepted items and country rules (for example, seafood must be cooked for Korea and Taiwan) are explained before pickup."
+          "vi": "Miễn phí đóng gói đông lạnh, bao gồm thùng xốp, túi giữ nhiệt, túi gel giữ nhiệt và hút chân không.",
+          "en": "Free frozen packing includes foam boxes, insulated bags, cold gel packs and vacuum sealing."
+        },
+        {
+          "vi": "Pega tư vấn trước về mặt hàng được phép gửi và điều kiện nhập khẩu theo từng quốc gia.",
+          "en": "Pega advises on permitted goods and country-specific import requirements before shipping."
         }
       ],
       "points": [
         {
-          "vi": "Miễn phí thùng xốp, túi giữ nhiệt, túi gel giữ nhiệt",
-          "en": "Free styrofoam box, insulated bag and gel packs"
+          "vi": "Miễn phí đóng gói đông lạnh, bao gồm thùng xốp, túi giữ nhiệt, túi gel giữ nhiệt và hút chân không.",
+          "en": "Free frozen packing includes foam boxes, insulated bags, cold gel packs and vacuum sealing."
         },
         {
           "vi": "Cấp đông -18°C hai đầu",
           "en": "Frozen at -18°C at both ends"
         },
         {
-          "vi": "Mỹ, Úc, Anh, Đức (EU), Hàn Quốc, Đài Loan",
-          "en": "USA, Australia, UK, Germany (EU), Korea, Taiwan"
+          "vi": "Mỹ, Úc, Đức (EU), Hàn Quốc và Đài Loan",
+          "en": "US, Australia, Germany (EU), South Korea and Taiwan"
         }
       ]
     },
@@ -88,8 +96,8 @@
       },
       "icon": "zap",
       "name": {
-        "vi": "Hỏa tốc nội địa",
-        "en": "Domestic express"
+        "vi": "Chuyển Phát Hỏa Tốc Nội Địa",
+        "en": "Domestic Express Delivery"
       },
       "short": {
         "vi": "Đường bay, giao ngay trong ngày hoặc trong 24h: Hà Nội, Hải Phòng, Đà Nẵng, TP.HCM, Cần Thơ.",
@@ -97,12 +105,16 @@
       },
       "body": [
         {
-          "vi": "Dịch vụ hỏa tốc nội địa bằng đường bay cho chứng từ, hàng gấp, hàng giá trị và hàng đông lạnh. Hàng được giao ngay trong ngày hoặc trong vòng 24 giờ tùy cặp thành phố và giờ nhận hàng.",
-          "en": "Domestic express by air for documents, urgent, high-value and frozen goods. Parcels are delivered the same day or within 24 hours, depending on the city pair and pickup time."
+          "vi": "Pega Express cung cấp dịch vụ chuyển phát hỏa tốc bằng đường hàng không giữa Hà Nội, Hải Phòng, Đà Nẵng, TP.HCM và Cần Thơ, giao trong ngày hoặc trong vòng 24 giờ.",
+          "en": "Pega Express offers express air delivery between Hanoi, Hai Phong, Da Nang, Ho Chi Minh City and Can Tho, with delivery the same day or within 24 hours."
         },
         {
-          "vi": "Khung giờ giao cụ thể được xác nhận khi bạn đặt đơn.",
-          "en": "The exact delivery window is confirmed when you book."
+          "vi": "Phù hợp với chứng từ, hàng hóa cần giao gấp, hàng giá trị và thực phẩm đông lạnh. Pega ưu tiên tốc độ vận chuyển, bảo đảm an toàn và hỗ trợ giao nhận nhanh chóng.",
+          "en": "Suitable for documents, urgent shipments, valuable goods and frozen food, with prompt pickup and careful handling."
+        },
+        {
+          "vi": "Thời gian giao hàng cụ thể được xác nhận theo tuyến bay, thời điểm tiếp nhận và địa chỉ giao hàng.",
+          "en": "The exact delivery time depends on the flight route, when we receive the parcel and the delivery address."
         }
       ],
       "points": [
@@ -136,13 +148,17 @@
         "en": "Standard packing & door pickup"
       },
       "short": {
-        "vi": "Thùng carton, quấn màng, chèn chống sốc theo chuẩn hàng không.",
-        "en": "Cartons, stretch wrap and cushioning to air-cargo standards."
+        "vi": "Đóng gói chuyên nghiệp – Bảo vệ hàng hóa – Tối ưu chi phí vận chuyển.",
+        "en": "Professional packing to protect your goods and manage shipping costs."
       },
       "body": [
         {
-          "vi": "Nhân viên Pega Express đến lấy hàng, cân đo và đóng gói lại nếu cần để hàng đi an toàn và không bị tính cước quy đổi quá cao.",
-          "en": "Pega Express staff pick up, weigh, measure and re-pack your goods when needed so they travel safely without excessive volumetric charges."
+          "vi": "Pega Express hỗ trợ lấy hàng tận nơi, kiểm tra, cân đo và đóng gói theo tiêu chuẩn vận chuyển hàng không. Sử dụng thùng carton, màng quấn và vật liệu chèn chống sốc phù hợp với từng loại hàng hóa.",
+          "en": "Pega Express offers door pickup, inspection, weighing, measuring and packing to air freight standards. We use cartons, stretch wrap and cushioning suited to each type of shipment."
+        },
+        {
+          "vi": "Hỗ trợ đóng gói lại khi cần thiết, tối ưu kích thước kiện hàng và hạn chế phát sinh cước quy đổi không cần thiết.",
+          "en": "We can repack goods when needed to reduce parcel size and avoid unnecessary volumetric charges."
         }
       ],
       "points": [
@@ -155,8 +171,40 @@
           "en": "Volume-optimised packing to lower cost"
         },
         {
-          "vi": "Quầy nhận hàng tại 431 Tân Sơn, gần sân bay",
-          "en": "Drop-off counter at 431 Tan Son, near the airport"
+          "vi": "Quầy giao dịch tại 431 Tân Sơn, thuận tiện di chuyển đến sân bay Tân Sơn Nhất.",
+          "en": "Drop-off is available at 431 Tan Son, near Tan Son Nhat Airport."
+        }
+      ]
+    },
+    {
+      "id": "special-goods",
+      "slug": {
+        "vi": "hang-kho-hang-dac-thu-yen-sao",
+        "en": "dry-food-special-goods-birds-nest"
+      },
+      "icon": "package",
+      "name": {
+        "vi": "Hàng Khô, Hàng Đặc Thù & Yến Sào",
+        "en": "Dry Food, Special Goods & Edible Bird’s Nest"
+      },
+      "short": {
+        "vi": "Tư vấn điều kiện gửi, đóng gói và báo giá theo loại hàng và nước đến.",
+        "en": "Get advice on shipping requirements, packing and rates for your goods and destination."
+      },
+      "body": [
+        {
+          "vi": "Khi gửi hàng khô, hàng đặc thù hoặc yến sào, hãy cung cấp loại hàng, cân nặng và nước đến để Pega kiểm tra điều kiện nhận gửi và báo giá cho kiện hàng.",
+          "en": "For dry food, special goods or edible bird’s nest, tell Pega what you are sending, its weight and destination so we can check acceptance requirements and provide a quote."
+        }
+      ],
+      "points": [
+        {
+          "vi": "Tư vấn quy định nhập khẩu theo nước đến.",
+          "en": "Get help with destination-specific import requirements."
+        },
+        {
+          "vi": "Báo giá theo thông tin kiện hàng.",
+          "en": "Request a quote based on your shipment details."
         }
       ]
     }

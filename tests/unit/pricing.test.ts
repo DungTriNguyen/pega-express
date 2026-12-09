@@ -45,6 +45,16 @@ describe("quote — từng nước, từng mốc cân", () => {
     if (g.ok && f.ok) expect(f.low).toBe(roundVnd(4 * (g.perKg + pricing.surchargePerKg.food!)));
   });
 
+  it.each(["electronics", "frozen", "birdNest"] as const)(
+    "chuyển %s sang báo giá riêng khi chưa có đơn giá phù hợp",
+    (goodsType) => {
+      expect(quote(pricing, { destinationId: "us", actualKg: 4, goodsType })).toEqual({
+        ok: false,
+        reason: "contact_for_price",
+      });
+    },
+  );
+
   it("dùng khối lượng quy đổi khi thùng to nhẹ", () => {
     const r = quote(pricing, {
       destinationId: "jp",

@@ -8,7 +8,7 @@ import { goodsTypes } from "@/domain/schemas";
 import { DemoNotice, PageHeader, Section, buttonClass } from "@/shared/ui";
 import { buildMetadata } from "@/shared/lib/seo";
 import { formatDate, formatVnd } from "@/shared/lib/utils";
-import { FrozenRoutes } from "@/features/destinations";
+import { BirdNestRates, FrozenRoutes } from "@/features/destinations";
 import { PageCrumbs } from "../_lib/crumbs";
 import { loadQuoteData } from "../_lib/page-data";
 
@@ -46,7 +46,7 @@ export default async function PricingPage({ params }: Props) {
           />
         }
       />
-      <Section>
+      <Section title={t("routes.title")}>
         {pricing.demo && <DemoNotice className="mb-6">{t("common.demoBadge")}</DemoNotice>}
         {pricing.validUntil && (
           <p className="mb-4 font-mono text-sm text-muted">
@@ -103,11 +103,14 @@ export default async function PricingPage({ params }: Props) {
           </table>
         </div>
 
+        <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
         <h2 id="dong-lanh" className="mt-14 font-display text-display-md font-bold uppercase">
           {t("frozen.title")}
         </h2>
         <p className="mt-2 mb-6 max-w-2xl text-muted">{t("frozen.subtitle")}</p>
         <FrozenRoutes pricing={pricing} destinations={destinations} locale={locale} />
+        <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
+        <BirdNestRates />
 
         <h2 className="mt-14 font-display text-display-md font-bold uppercase">{t("pages.pricing.surcharges")}</h2>
         <table className="mt-4 w-full max-w-xl border-collapse text-left">

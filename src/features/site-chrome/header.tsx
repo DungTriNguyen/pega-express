@@ -19,13 +19,13 @@ export async function Header() {
         <Link href="/" className="shrink-0" aria-label={`Pega Express — ${tc("brandTagline")}`}>
           <Logo priority className="h-8 sm:h-10 lg:h-11" alt="" />
         </Link>
-        <nav aria-label={t("main")} className="ml-4 hidden lg:block">
+        <nav aria-label={t("main")} className="hidden lg:block xl:ml-4">
           <ul className="flex items-center gap-1">
             {items.map((i) => (
               <li key={i.href}>
                 <Link
                   href={i.href}
-                  className="inline-flex min-h-11 items-center rounded-md px-3 font-sub text-[0.95rem] font-semibold text-fg transition-colors hover:text-brand-strong"
+                  className="inline-flex min-h-11 items-center rounded-md px-2 font-sub text-[0.95rem] font-semibold whitespace-nowrap text-fg transition-colors hover:text-brand-strong xl:px-3"
                 >
                   {i.label}
                 </Link>

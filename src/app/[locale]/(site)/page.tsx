@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight, Globe, MessageCircle, Package, Phone, Snowflake, Truck, Zap } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { getRepositories } from "@/data";
 import { site, zaloUrl } from "@/shared/config/site";
-import { Section, FaqList, JsonLd, buttonClass, DemoNotice } from "@/shared/ui";
+import { Section, FaqList, JsonLd, buttonClass } from "@/shared/ui";
 import { Hero, TrustBar, ProcessSteps, CapabilityGallery, FinalCta } from "@/shared/sections";
 import { buildMetadata, faqSchema } from "@/shared/lib/seo";
-import { DeparturesBoard, FrozenRoutes, RouteMap } from "@/features/destinations";
+import { BirdNestRates, DeparturesBoard, FrozenRoutes, RouteMap } from "@/features/destinations";
 import { HeroCard } from "@/features/hero-card";
 import { QuoteCalculator } from "@/features/quote";
 import { TrackingForm } from "@/features/tracking";
@@ -31,6 +32,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const serviceIcons = { globe: Globe, zap: Zap, package: Package, truck: Truck, snowflake: Snowflake } as const;
+
+const partners = [
+  { name: "FedEx", logo: "fedex", width: 352, height: 98 },
+  { name: "DHL", logo: "dhl", width: 352, height: 49 },
+  { name: "UPS", logo: "ups", width: 108, height: 128 },
+  { name: "Viettel Post", logo: "viettel-post", width: 330, height: 128 },
+  { name: "EMS", logo: "ems", width: 352, height: 67 },
+] as const;
 
 export default async function HomePage({ params }: Props) {
   const { locale } = await params;
@@ -102,6 +111,7 @@ export default async function HomePage({ params }: Props) {
         }
       >
         <DeparturesBoard rows={boardRows} locale={locale} demo={pricing.demo} />
+        <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
       </Section>
 
       <Section
@@ -117,6 +127,8 @@ export default async function HomePage({ params }: Props) {
         }
       >
         <FrozenRoutes pricing={pricing} destinations={destinations} locale={locale} />
+        <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
+        <BirdNestRates />
       </Section>
 
       <Section
@@ -125,7 +137,7 @@ export default async function HomePage({ params }: Props) {
         title={t("services.title")}
         subtitle={t("services.subtitle")}
       >
-        <ul className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {services.map((s) => {
             const Icon = serviceIcons[s.icon];
             return (
@@ -188,7 +200,31 @@ export default async function HomePage({ params }: Props) {
         </ul>
       </Section>
 
-      <Section id="cong-cu" tone="alt" eyebrow={t("quickTools.eyebrow")} title={t("quickTools.title")}>
+      <Section id="doi-tac" tone="inverse" title={t("partners")}>
+        <ul className="grid grid-cols-4 gap-3 md:grid-cols-5 lg:gap-5">
+          {partners.map(({ name, logo, width, height }) => (
+            <li
+              key={logo}
+              className="group relative col-span-2 grid min-h-24 place-items-center overflow-hidden rounded-sm bg-ivory-50 px-5 py-4 last:col-start-2 md:col-span-1 md:min-h-28 md:last:col-start-auto lg:min-h-32"
+            >
+              <Image
+                src={`/media/partners/${logo}.webp`}
+                width={width}
+                height={height}
+                alt={name}
+                unoptimized
+                className="h-12 w-full max-w-36 object-contain motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:-translate-y-1 motion-safe:group-hover:scale-105 lg:h-16"
+              />
+              <span
+                aria-hidden
+                className="pointer-events-none absolute inset-x-5 bottom-0 h-0.5 bg-brand opacity-0 group-hover:opacity-100 motion-safe:scale-x-50 motion-safe:transition-[transform,opacity] motion-safe:duration-300 motion-safe:group-hover:scale-x-100"
+              />
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      {/* <Section id="cong-cu" tone="alt" eyebrow={t("quickTools.eyebrow")} title={t("quickTools.title")}>
         <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
           <div className="border border-border bg-surface p-6 sm:p-8">
             <h3 className="mb-5 font-sub text-lg font-semibold">{t("heroCard.tabQuote")}</h3>
@@ -199,13 +235,10 @@ export default async function HomePage({ params }: Props) {
             <TrackingForm zaloUrl={zalo} />
           </div>
         </div>
-      </Section>
+      </Section> */}
 
       {testimonials.length > 0 && (
         <Section id="cam-nhan" eyebrow={t("testimonials.eyebrow")} title={t("testimonials.title")}>
-          {/* {testimonials.some((x) => x.demo) && (
-            <DemoNotice className="mb-6">{t("testimonials.placeholderNotice")}</DemoNotice>
-          )} */}
           <TestimonialsCarousel
             items={testimonials.map((x) => ({
               id: x.id,
@@ -219,10 +252,6 @@ export default async function HomePage({ params }: Props) {
           />
         </Section>
       )}
-
-      <Section id="faq" tone="alt" eyebrow={t("faq.eyebrow")} title={t("faq.title")}>
-        <FaqList items={faqItems} />
-      </Section>
 
       <FinalCta
         title={t("finalCta.title")}
@@ -243,6 +272,10 @@ export default async function HomePage({ params }: Props) {
           </>
         }
       />
+
+      <Section id="faq" tone="alt" className="py-10 sm:py-12" eyebrow={t("faq.eyebrow")} title={t("faq.title")}>
+        <FaqList items={faqItems} />
+      </Section>
     </>
   );
 }

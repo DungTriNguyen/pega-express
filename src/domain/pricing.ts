@@ -40,6 +40,13 @@ export function quote(pricing: Pricing, input: QuoteInput): QuoteResult {
   if (!Number.isFinite(input.actualKg) || input.actualKg <= 0) {
     return { ok: false, reason: "invalid_weight" };
   }
+  if (
+    input.goodsType === "frozen" ||
+    input.goodsType === "birdNest" ||
+    (input.goodsType === "electronics" && pricing.surchargePerKg.electronics === undefined)
+  ) {
+    return { ok: false, reason: "contact_for_price" };
+  }
   const volumetricKg = input.dims ? volumetricWeightKg(input.dims, pricing.volumetricDivisor) : 0;
   const chargeableKg = chargeableWeightKg(input.actualKg, volumetricKg, pricing.stepKg, pricing.minChargeableKg);
   const bracket = [...brackets].sort((a, b) => a.upToKg - b.upToKg).find((b) => chargeableKg <= b.upToKg);

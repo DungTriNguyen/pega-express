@@ -25,7 +25,7 @@
   "nav": {
     "services": "Services",
     "destinations": "Destinations",
-    "pricing": "Pricing",
+    "pricing": "Shipping Rates",
     "tracking": "Tracking",
     "contact": "Contact",
     "about": "About",
@@ -50,8 +50,8 @@
   },
   "hero": {
     "eyebrow": "SGN · Warehouse at Tan Son Nhat airport",
-    "title": "International shipping from Ho Chi Minh City — fast, safe, clear prices",
-    "subtitle": "Dedicated routes to the USA, Australia, Japan, Korea, Canada, Taiwan and more. Door pickup, standard packing, tracking at every leg.",
+    "title": "International Shipping from Ho Chi Minh City – Fast, Safe and Affordable",
+    "subtitle": "Dedicated routes to the US, Australia, Canada, Europe, the UK, Japan, South Korea, Taiwan, China and many other destinations. We offer door pickup, professional packing and shipment tracking from Vietnam to the recipient.",
     "primaryCta": "See prices",
     "secondaryCta": "Chat on Zalo",
     "photoCaption": "Real photo: Pega Express shipments at the airport cargo terminal"
@@ -69,16 +69,16 @@
     "airport": "Warehouse at TSN airport",
     "airportNote": "431 Tan Son, near the cargo terminal",
     "routes": "countries & territories",
-    "routesNote": "USA, Australia, Japan, Korea…",
+    "routesNote": "US, Canada, Australia, Europe, UK, Japan, South Korea, Taiwan, China…",
     "domestic": "domestic express cities",
     "domesticNote": "HAN · HPH · DAD · SGN · VCA",
     "hours": "Opening hours",
     "pickup": "Door pickup"
   },
   "routes": {
-    "eyebrow": "Departures board",
-    "title": "12 main routes, 200 countries & territories, public prices",
-    "subtitle": "Shipped from Ho Chi Minh City. Lowest price per kg and estimated transit time. Pick a route for details.",
+    "eyebrow": "Shipping Rates",
+    "title": "Air Freight Rates",
+    "subtitle": "12 main routes – 200+ countries and territories – clear, published rates.",
     "colDestination": "Destination",
     "colCode": "Code",
     "colPrice": "From",
@@ -88,67 +88,69 @@
     "allRoutes": "All routes",
     "colOrigin": "Origin",
     "originName": "Ho Chi Minh City",
-    "contact": "Contact us"
+    "contact": "Contact us",
+    "priceNotice": "Rates are indicative. Please contact Pega Express for advice and an accurate quote for your goods.",
+    "birdNestTitle": "Edible Bird’s Nest Air Freight Rates"
   },
   "services": {
     "eyebrow": "Services",
-    "title": "One partner for every shipment",
-    "subtitle": "From a gift for family to samples for a partner."
+    "title": "One Point of Contact for All Your Shipping Needs",
+    "subtitle": "From gifts for family to samples and shipments for business and international partners."
   },
   "process": {
-    "eyebrow": "How it works",
-    "title": "4 steps, from quote to doorstep",
+    "eyebrow": "Shipping Process",
+    "title": "Four Simple Steps from Quote to Delivery",
     "steps": {
       "1": {
         "title": "Quote",
-        "body": "Enter destination and weight for an instant estimate, or message us on Zalo."
+        "body": "Choose the destination country and provide the weight and parcel details for a quick estimate. You can also contact Pega on Zalo for advice."
       },
       "2": {
         "title": "Pickup & packing",
-        "body": "We collect at your door, weigh transparently and pack to air-cargo standards."
+        "body": "Pega collects your parcel, weighs and measures it openly, and packs it to air freight standards."
       },
       "3": {
-        "title": "Flight & customs",
-        "body": "Parcels are consolidated near the airport, flown on dedicated routes and cleared through customs."
+        "title": "Shipping & Customs Clearance",
+        "body": "Parcels are consolidated near Tan Son Nhat Airport and shipped on dedicated routes with the required customs procedures."
       },
       "4": {
-        "title": "Delivered",
-        "body": "You receive a waybill number to track the journey until the recipient signs."
+        "title": "Delivery to the Recipient",
+        "body": "Use your tracking number to follow the shipment and check its status until it reaches the recipient."
       }
     }
   },
   "capability": {
     "eyebrow": "Shipping capability",
-    "title": "Team, warehouse and transport",
-    "subtitle": "Illustrations of the Pega Express team, parcel handling and the transport modes we use.",
+    "title": "Professional Team – Established Processes – Global Connections",
+    "subtitle": "Pega Express invests in its team, receiving warehouse and handling processes, with an air and road network for domestic and international shipments.",
     "realBadge": "Real photo",
     "prev": "Previous photo",
     "next": "Next photo",
     "illustrationBadge": "Illustration"
   },
   "why": {
-    "eyebrow": "Why Pega",
-    "title": "Five values, one promise",
+    "eyebrow": "Why Choose Pega Express",
+    "title": "Five Values that Guide Our Service",
     "items": {
       "speed": {
         "title": "Speed",
-        "body": "A warehouse right by the airport shortens consolidation before each flight."
+        "body": "Our receiving warehouse near Tan Son Nhat Airport helps consolidate and process cargo quickly before each flight."
       },
       "trust": {
         "title": "Reliability",
-        "body": "A registered company with a public tax ID and prices shown before you ship."
+        "body": "Business details, our tax ID and indicative rates are available before you ship."
       },
       "connect": {
         "title": "Connection",
-        "body": "12 international routes, a frozen route and domestic express in one place."
+        "body": "12 key international routes, frozen shipping and domestic express delivery."
       },
       "breakthrough": {
-        "title": "Breakthrough",
-        "body": "Instant quotes and one-tap tracking — no waiting for a callback to know the price."
+        "title": "Transparency",
+        "body": "Check rates quickly, track each parcel and stay up to date on your shipment."
       },
       "together": {
         "title": "Partnership",
-        "body": "Country-specific advice on what you can ship before you seal the box."
+        "body": "Get country-specific guidance on permitted goods, import rules and shipping conditions."
       }
     }
   },
@@ -165,7 +167,10 @@
       "food": "Dry food",
       "cosmetics": "Cosmetics",
       "medicine": "Medicine / supplements",
-      "liquid": "Liquids"
+      "liquid": "Liquids",
+      "electronics": "Electronic devices",
+      "frozen": "Frozen food",
+      "birdNest": "Edible bird’s nest"
     },
     "weight": "Weight (kg)",
     "dimensions": "Box size (cm)",
@@ -186,7 +191,7 @@
       "unknown_destination": "Please choose a destination.",
       "invalid_weight": "Enter a weight greater than 0.",
       "over_max_weight": "Shipments over {max} kg — please contact us for a custom quote.",
-      "contact_for_price": "This route has no public rate yet — please contact us for a quote."
+      "contact_for_price": "No public rate is available for this selection. Please contact us for a quote."
     },
     "empty": "Enter destination and weight to see an estimate."
   },
@@ -343,7 +348,7 @@
     },
     "pricing": {
       "title": "International shipping rates per kg",
-      "h1": "International shipping rates",
+      "h1": "Shipping Rates",
       "description": "International shipping rates from Ho Chi Minh City: lowest price per kg, estimated transit, frozen routes and surcharges.",
       "intro": "Shipped from Ho Chi Minh City. \"From\" is the lowest per-kg price on each route's rate card (usually for large shipments). Small parcels are priced per package — use the quote tool for a weight-based estimate.",
       "surcharges": "Surcharges by goods type",
@@ -383,25 +388,52 @@
     "about": {
       "title": "About Pega Express — Courier company in Ho Chi Minh City",
       "h1": "About Pega Express",
-      "description": "Company details, addresses and mission of Pega Express — an international shipping company in Ho Chi Minh City.",
-      "lead": "Pega Express (PEGA EXPRESS COMPANY LIMITED) is a courier and international shipping company in Ho Chi Minh City, operating since 25 September 2026. We are not affiliated with Pegasystems software or the PEGA e-bike brand.",
-      "facts": "Company facts",
-      "legalName": "Legal name",
-      "intlName": "International name",
-      "taxId": "Tax ID",
-      "founded": "Operating since",
-      "representative": "Legal representative",
-      "operating": "Operating address",
-      "registered": "Registered office",
-      "phone": "Hotline / Zalo",
-      "email": "Email",
+      "description": "Learn about the mission of Pega Express and how our Ho Chi Minh City team helps customers prepare, ship and track their parcels.",
+      "lead": "From Ho Chi Minh City, Pega Express helps families send gifts to loved ones and businesses send samples to partners. We start by asking what you are sending, where it is going and when the recipient needs it.",
       "mission": "Mission",
-      "missionText": "Connecting goods – Shortening distances – Adding value.",
+      "missionText": "We want you to understand your parcel’s journey and feel confident handing it over. Before you decide to ship, our team explains which items are accepted, how the rate is calculated and when to expect delivery.",
       "vision": "Vision",
-      "visionText": "To become a trusted, dynamic, internationally connected logistics brand.",
+      "visionText": "Our aim is to be a courier that people can rely on, whether they are shipping for the first time or sending parcels regularly.",
       "story": "Brand story",
       "storyText": "Pegasus — the winged horse — stands for the drive to overcome distance and time. The orange arc in our logo is the flight path that carries your parcels around the world.",
-      "values": "Core values"
+      "values": "Core values",
+      "approach": "From drop-off or pickup to delivery, shipment updates help you follow each stage. If a schedule changes, you can check the status with your tracking number or contact the Pega team for help.",
+      "support": "Support along the way",
+      "supportText": "Arrange a pickup or bring your parcel to our counter. Once it ships, you can follow it with your tracking number and contact the Pega team with questions about any stage of delivery.",
+      "shippingTitle": "What can you send with Pega?",
+      "shippingIntro": "Gifts, product samples and frozen food each have different packing, timing and acceptance requirements.",
+      "exploreServices": "Explore our services",
+      "scenarios": {
+        "personal": {
+          "title": "Gifts for family and friends",
+          "body": "If you are sending clothing, gifts or dried food, tell Pega what is in the parcel and where it is going. The team can advise on destination rules and how to prepare the parcel."
+        },
+        "business": {
+          "title": "Product samples for partners",
+          "body": "If your samples are for approval or an exhibition, share the date your partner needs them. Pega can advise on estimated transit times and suitable protective packing."
+        },
+        "frozen": {
+          "title": "Frozen food",
+          "body": "For goods that need to stay cold, Pega checks whether the item and route can be accepted, then advises on vacuum sealing, insulated boxes and suitable cooling materials."
+        }
+      },
+      "prepareTitle": "What to prepare before shipping",
+      "prepareIntro": "These three details help Pega check the route, advise on packing and estimate the cost for your parcel.",
+      "preparation": {
+        "destination": {
+          "title": "Destination and deadline",
+          "body": "Have the destination country, city and postal code ready if available. If the recipient needs the parcel by a specific date, mention it when you ask for a quote."
+        },
+        "contents": {
+          "title": "Parcel contents",
+          "body": "List the items and quantities. Flag food, battery-powered devices, liquids and fragile items in advance so Pega can check the shipping requirements."
+        },
+        "measurements": {
+          "title": "Weight and dimensions",
+          "body": "Weigh the parcel and measure the length, width and height of the packed box. Dimensions help estimate the cost when a parcel is light but takes up a lot of space."
+        }
+      },
+      "viewProcess": "See how shipping works"
     },
     "contact": {
       "title": "Contact Pega Express",
@@ -430,19 +462,21 @@
     }
   },
   "frozen": {
-    "eyebrow": "Frozen route",
-    "title": "Frozen shipping to the USA, Australia, UK, Germany, Korea, Taiwan",
-    "subtitle": "Seafood and frozen food kept cold the whole way. Lowest price per kg from each rate card.",
+    "eyebrow": "Frozen Routes",
+    "title": "Shipping frozen goods to the US, Australia, Germany, South Korea, and Taiwan",
+    "subtitle": "Ship frozen goods to the US, Australia, Germany, South Korea and Taiwan.",
     "freeTitle": "Free frozen packing",
     "free": {
       "box": "Styrofoam box",
       "bag": "Insulated bag",
       "gel": "Cold gel packs",
-      "freeze": "Frozen at -18°C at both ends"
+      "freeze": "Frozen at -18°C at both ends",
+      "vacuum": "Vacuum sealing"
     },
     "colRoute": "Route",
     "minKg": "from {kg} kg",
     "contact": "Contact for a quote",
     "cta": "Get a frozen-shipping quote"
-  }
+  },
+  "partners": "Partners"
 }

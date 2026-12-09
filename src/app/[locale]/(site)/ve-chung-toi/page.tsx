@@ -1,14 +1,20 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { ArrowRight, Globe, Package, Snowflake } from "lucide-react";
+import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
-import { site } from "@/shared/config/site";
-import { PageHeader, ResponsiveImage, Section, WingDivider } from "@/shared/ui";
+import { PageHeader, ResponsiveImage, Section, WingDivider, buttonClass } from "@/shared/ui";
 import { buildMetadata } from "@/shared/lib/seo";
-import { formatDate } from "@/shared/lib/utils";
 import { PageCrumbs } from "../_lib/crumbs";
 import { loadImages } from "../_lib/page-data";
 
 type Props = { params: Promise<{ locale: AppLocale }> };
+
+const shippingScenarios = [
+  { key: "personal", Icon: Globe },
+  { key: "business", Icon: Package },
+  { key: "frozen", Icon: Snowflake },
+] as const;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
@@ -27,20 +33,6 @@ export default async function AboutPage({ params }: Props) {
   const t = await getTranslations();
   const images = await loadImages(locale);
   const photo = images.find((i) => i.id === "company") ?? images[0]!;
-  const facts: [string, string][] = [
-    [t("pages.about.legalName"), site.legalName],
-    [t("pages.about.intlName"), site.internationalName],
-    [t("pages.about.taxId"), site.taxId],
-    [t("pages.about.founded"), formatDate(site.foundingDate, locale)],
-    [t("pages.about.representative"), site.representative],
-    [
-      t("pages.about.operating"),
-      `${site.operatingAddress.street}, ${site.operatingAddress.ward}, ${locale === "vi" ? site.operatingAddress.city : site.operatingAddress.cityEn}`,
-    ],
-    [t("pages.about.registered"), site.registeredAddress],
-    [t("pages.about.phone"), site.phone.display],
-    [t("pages.about.email"), site.email],
-  ];
   return (
     <>
       <PageHeader
@@ -55,17 +47,11 @@ export default async function AboutPage({ params }: Props) {
         }
       />
       <Section>
-        <div className="grid gap-12 lg:grid-cols-2">
+        <div className="grid items-center gap-12 lg:grid-cols-2">
           <div>
-            <h2 className="font-display text-display-md font-bold uppercase">{t("pages.about.facts")}</h2>
-            <dl className="mt-6 divide-y divide-border border-y border-border">
-              {facts.map(([k, v]) => (
-                <div key={k} className="grid gap-1 py-3 sm:grid-cols-[12rem_1fr]">
-                  <dt className="font-mono text-xs tracking-wider text-muted uppercase">{k}</dt>
-                  <dd className="font-medium">{v}</dd>
-                </div>
-              ))}
-            </dl>
+            <h2 className="font-display text-display-md font-bold uppercase">{t("pages.about.mission")}</h2>
+            <p className="mt-5 max-w-prose text-lg">{t("pages.about.missionText")}</p>
+            <p className="mt-4 max-w-prose text-muted">{t("pages.about.approach")}</p>
           </div>
           <figure>
             <ResponsiveImage
@@ -79,12 +65,35 @@ export default async function AboutPage({ params }: Props) {
           </figure>
         </div>
       </Section>
+      <Section
+        id="gui-hang"
+        tone="alt"
+        title={t("pages.about.shippingTitle")}
+        subtitle={t("pages.about.shippingIntro")}
+        actions={
+          <Link href="/dich-vu" className={buttonClass("secondary", "md", "self-start md:shrink-0 md:self-end")}>
+            {t("pages.about.exploreServices")} <ArrowRight aria-hidden className="size-4" />
+          </Link>
+        }
+      >
+        <ul className="grid gap-px border border-border bg-border md:grid-cols-3">
+          {shippingScenarios.map(({ key, Icon }) => (
+            <li key={key} className="bg-surface p-6 lg:p-8">
+              <Icon aria-hidden className="size-6 text-brand-strong" />
+              <h3 className="mt-5 font-display text-2xl font-bold uppercase">
+                {t(`pages.about.scenarios.${key}.title`)}
+              </h3>
+              <p className="mt-3 text-muted">{t(`pages.about.scenarios.${key}.body`)}</p>
+            </li>
+          ))}
+        </ul>
+      </Section>
       <Section tone="inverse">
         <WingDivider className="text-orange-400" />
         <div className="mt-10 grid gap-10 md:grid-cols-3">
           {(
             [
-              ["mission", "missionText"],
+              ["support", "supportText"],
               ["vision", "visionText"],
               ["story", "storyText"],
             ] as const
@@ -95,16 +104,33 @@ export default async function AboutPage({ params }: Props) {
             </div>
           ))}
         </div>
-        <h2 className="mt-14 font-mono text-xs tracking-[0.2em] text-orange-300 uppercase">
-          {t("pages.about.values")}
-        </h2>
-        <ul className="mt-4 flex flex-wrap gap-3">
+        <h2 className="mt-14 font-display text-3xl font-bold text-orange-300 uppercase">{t("pages.about.values")}</h2>
+        <ul className="mt-6 grid gap-6 sm:grid-cols-2 xl:grid-cols-5">
           {(["speed", "trust", "connect", "breakthrough", "together"] as const).map((k) => (
-            <li key={k} className="border border-charcoal-700 px-4 py-2 font-display text-xl font-bold uppercase">
-              {t(`why.items.${k}.title`)}
+            <li key={k} className="border-charcoal-600 border-t pt-4">
+              <h3 className="font-display text-xl font-bold uppercase">{t(`why.items.${k}.title`)}</h3>
+              <p className="mt-2 text-sm text-charcoal-200">{t(`why.items.${k}.body`)}</p>
             </li>
           ))}
         </ul>
+      </Section>
+      <Section id="chuan-bi-gui-hang" title={t("pages.about.prepareTitle")} subtitle={t("pages.about.prepareIntro")}>
+        <ul className="grid gap-6 sm:grid-cols-3">
+          {(["destination", "contents", "measurements"] as const).map((key) => (
+            <li key={key} className="border-t border-border-strong pt-5">
+              <h3 className="font-display text-2xl font-bold uppercase">{t(`pages.about.preparation.${key}.title`)}</h3>
+              <p className="mt-2 text-muted">{t(`pages.about.preparation.${key}.body`)}</p>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link href="/bao-gia" className={buttonClass("primary", "md")}>
+            {t("common.getQuote")} <ArrowRight aria-hidden className="size-4" />
+          </Link>
+          <Link href="/quy-trinh-gui-hang" className={buttonClass("secondary", "md")}>
+            {t("pages.about.viewProcess")}
+          </Link>
+        </div>
       </Section>
     </>
   );

@@ -1,12 +1,13 @@
 "use client";
 
 import { useId, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { goodsTypes, type GoodsType } from "@/domain/constants";
 import type { Pricing } from "@/domain/schemas";
 import { maxSupportedKg, quote, type QuoteResult } from "@/domain/pricing";
-import { useRouter } from "@/i18n/navigation";
+import { getPathname } from "@/i18n/navigation";
 import { Badge, Button, FieldError, Input, Label, Select } from "@/shared/ui";
 import { formatVnd } from "@/shared/lib/utils";
 import { saveQuoteDraft } from "@/shared/lib/quote-draft";
@@ -66,7 +67,7 @@ export function QuoteCalculator({
       dimensions: dims.l && dims.w && dims.h ? `${dims.l}x${dims.w}x${dims.h}` : undefined,
       goodsType,
     });
-    router.push({ pathname: "/bao-gia", hash: "lead-form" } as never);
+    router.push(`${getPathname({ href: "/bao-gia", locale })}#lead-form`);
   };
 
   const ids = { dest: `${uid}-dest`, goods: `${uid}-goods`, weight: `${uid}-w`, err: `${uid}-err` };
@@ -158,6 +159,11 @@ export function QuoteCalculator({
       <div aria-live="polite" className="min-h-6">
         {errorText && <FieldError id={ids.err}>{errorText}</FieldError>}
         {!result && !compact && <p className="text-sm text-muted">{t("empty")}</p>}
+        {result && !result.ok && result.reason === "contact_for_price" && (
+          <Button type="button" variant="secondary" className="mt-3 w-full" onClick={goExact}>
+            {t("getExact")}
+          </Button>
+        )}
         {result?.ok && (
           <div className="border-t-2 border-dashed border-border-strong pt-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
