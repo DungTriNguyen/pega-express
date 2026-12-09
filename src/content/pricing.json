@@ -1083,9 +1083,6 @@
         "minKg": 10
       },
       {
-        "destinationId": "gb"
-      },
-      {
         "destinationId": "de",
         "fromPerKg": 357000,
         "minKg": 10

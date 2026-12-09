@@ -9,7 +9,7 @@ import { goodsTypes, leadSchema, type LeadInput, type Lead } from "@/domain/sche
 import { Link, useRouter } from "@/i18n/navigation";
 import { Button, FieldError, Input, Label, Select, Textarea, buttonClass } from "@/shared/ui";
 import { publicEnv } from "@/shared/config/public-env";
-import { readQuoteDraft } from "@/shared/lib/quote-draft";
+import { QUOTE_DRAFT_CHANGED, readQuoteDraft } from "@/shared/lib/quote-draft";
 import { track } from "@/features/analytics";
 import { Turnstile } from "./turnstile";
 
@@ -53,12 +53,17 @@ export function LeadForm({ destinations, privacySlug, zaloUrl, phoneHref, phoneD
   });
 
   useEffect(() => {
-    const draft = readQuoteDraft();
-    if (!draft) return;
-    if (draft.destination) setValue("destination", draft.destination);
-    if (draft.weightKg) setValue("weightKg", draft.weightKg);
-    if (draft.dimensions) setValue("dimensions", draft.dimensions);
-    if (draft.goodsType) setValue("goodsType", draft.goodsType);
+    const applyDraft = () => {
+      const draft = readQuoteDraft();
+      if (!draft) return;
+      if (draft.destination) setValue("destination", draft.destination);
+      if (draft.weightKg) setValue("weightKg", draft.weightKg);
+      if (draft.dimensions) setValue("dimensions", draft.dimensions);
+      if (draft.goodsType) setValue("goodsType", draft.goodsType);
+    };
+    applyDraft();
+    window.addEventListener(QUOTE_DRAFT_CHANGED, applyDraft);
+    return () => window.removeEventListener(QUOTE_DRAFT_CHANGED, applyDraft);
   }, [setValue]);
 
   useEffect(() => {

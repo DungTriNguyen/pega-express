@@ -4,7 +4,7 @@ import { Link } from "@/i18n/navigation";
 import type { Destination, Pricing } from "@/domain/schemas";
 import { formatVndShort } from "@/shared/lib/utils";
 
-const freeKeys = ["box", "bag", "gel", "freeze"] as const;
+const freeKeys = ["box", "bag", "gel", "vacuum", "freeze"] as const;
 
 /**
  * Tuyến đông lạnh: danh sách quyền lợi đóng gói miễn phí + bảng giá từ mỗi kg theo tuyến.

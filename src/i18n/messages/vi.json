@@ -25,7 +25,7 @@
   "nav": {
     "services": "Dịch vụ",
     "destinations": "Tuyến",
-    "pricing": "Bảng giá",
+    "pricing": "Bảng Giá Cước",
     "tracking": "Tra cứu",
     "contact": "Liên hệ",
     "about": "Về chúng tôi",
@@ -50,8 +50,8 @@
   },
   "hero": {
     "eyebrow": "SGN · Kho hàng khu sân bay Tân Sơn Nhất",
-    "title": "Gửi hàng quốc tế từ TP.HCM — nhanh, an toàn, giá rõ ràng",
-    "subtitle": "Chuyên tuyến Mỹ, Úc, Nhật, Hàn, Canada, Đài Loan... Lấy hàng tận nhà, đóng gói chuẩn, theo dõi hành trình từng chặng.",
+    "title": "Gửi Hàng Quốc Tế Từ TP.HCM – Nhanh Chóng, An Toàn, Tiết Kiệm",
+    "subtitle": "Chuyên tuyến Mỹ, Úc, Canada, Châu Âu, Anh Quốc, Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc và nhiều quốc gia khác. Hỗ trợ lấy hàng tận nơi, đóng gói chuyên nghiệp, theo dõi hành trình minh bạch từ Việt Nam đến tay người nhận.",
     "primaryCta": "Xem giá ngay",
     "secondaryCta": "Chat Zalo",
     "photoCaption": "Ảnh thật: hàng của Pega Express tại nhà ga hàng hóa sân bay"
@@ -69,16 +69,16 @@
     "airport": "Kho khu sân bay TSN",
     "airportNote": "431 Tân Sơn, gần nhà ga hàng hóa",
     "routes": "quốc gia và vùng lãnh thổ",
-    "routesNote": "Mỹ, Úc, Nhật, Hàn, Đài…",
+    "routesNote": "Mỹ, Canada, Úc, Châu Âu, Anh Quốc, Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc…",
     "domestic": "thành phố hỏa tốc nội địa",
     "domesticNote": "Hà Nội · HCM · Đà Nẵng · Cần Thơ · Hải Phòng",
     "hours": "Giờ làm việc",
     "pickup": "Lấy hàng tận nơi"
   },
   "routes": {
-    "eyebrow": "Bảng giờ bay",
-    "title": "12 tuyến chính, 200 quốc gia và vùng lãnh thổ, giá công khai",
-    "subtitle": "Gửi từ TP.HCM. Giá từ mỗi kg (mức thấp nhất trong bảng giá) và thời gian giao dự kiến. Chọn một tuyến để xem chi tiết.",
+    "eyebrow": "Bảng Giá Cước",
+    "title": "Bảng Giá Cước Bay",
+    "subtitle": "12 tuyến chính – 200+ quốc gia và vùng lãnh thổ – giá cước công khai, minh bạch.",
     "colDestination": "Điểm đến",
     "colCode": "Mã",
     "colPrice": "Giá từ",
@@ -88,67 +88,69 @@
     "allRoutes": "Tất cả tuyến",
     "colOrigin": "Điểm gửi",
     "originName": "TP.HCM",
-    "contact": "Liên hệ"
+    "contact": "Liên hệ",
+    "priceNotice": "Bảng giá chỉ mang tính tham khảo. Quý khách vui lòng liên hệ Pega Express để được tư vấn và báo giá chính xác theo từng loại hàng hóa.",
+    "birdNestTitle": "Cước Bay Yến Sào"
   },
   "services": {
     "eyebrow": "Dịch vụ",
-    "title": "Một đầu mối cho mọi lô hàng",
-    "subtitle": "Từ món quà gửi người thân tới hàng mẫu cho đối tác."
+    "title": "Một Đầu Mối – Trọn Vẹn Mọi Nhu Cầu Vận Chuyển",
+    "subtitle": "Từ những món quà gửi người thân đến hàng mẫu, hàng hóa phục vụ kinh doanh và hợp tác quốc tế."
   },
   "process": {
-    "eyebrow": "Quy trình",
-    "title": "4 bước, từ báo giá tới tận tay người nhận",
+    "eyebrow": "Quy Trình Vận Chuyển",
+    "title": "4 Bước Đơn Giản – Từ Báo Giá Đến Giao Hàng Tận Tay",
     "steps": {
       "1": {
         "title": "Báo giá",
-        "body": "Nhập nước đến và cân nặng để biết giá dự kiến trong vài giây, hoặc nhắn Zalo."
+        "body": "Chọn quốc gia nhận hàng, cung cấp cân nặng và thông tin kiện hàng để nhận báo giá dự kiến nhanh chóng. Hoặc liên hệ Pega qua Zalo để được tư vấn."
       },
       "2": {
         "title": "Lấy hàng & đóng gói",
-        "body": "Nhân viên lấy hàng tận nơi, cân đo minh bạch và đóng gói chuẩn hàng không."
+        "body": "Nhân viên Pega hỗ trợ lấy hàng tận nơi, cân đo minh bạch và đóng gói cẩn thận theo tiêu chuẩn vận chuyển hàng không."
       },
       "3": {
-        "title": "Bay & thông quan",
-        "body": "Hàng được tập kết tại kho khu sân bay, bay theo chuyên tuyến và làm thủ tục hải quan."
+        "title": "Vận Chuyển & Thông Quan",
+        "body": "Hàng hóa được tập kết tại kho khu vực sân bay Tân Sơn Nhất, vận chuyển theo chuyên tuyến và thực hiện các thủ tục hải quan cần thiết."
       },
       "4": {
-        "title": "Giao tận tay",
-        "body": "Bạn nhận mã vận đơn để tra cứu hành trình cho tới khi người nhận ký nhận."
+        "title": "Giao Hàng Tận Tay",
+        "body": "Cung cấp mã vận đơn để khách hàng theo dõi hành trình và cập nhật trạng thái cho đến khi hàng được giao đến người nhận."
       }
     }
   },
   "capability": {
     "eyebrow": "Năng lực vận chuyển",
-    "title": "Đội ngũ, kho hàng và phương tiện",
-    "subtitle": "Hình minh họa về đội ngũ, quy trình nhận hàng và các phương thức vận chuyển của Pega Express.",
+    "title": "Đội Ngũ Chuyên Nghiệp – Quy Trình Bài Bản – Kết Nối Toàn Cầu",
+    "subtitle": "Pega Express chú trọng đầu tư đội ngũ nhân sự, kho tiếp nhận và quy trình xử lý hàng hóa, kết hợp mạng lưới vận chuyển đường hàng không và đường bộ, đáp ứng nhu cầu gửi hàng trong nước và quốc tế.",
     "realBadge": "Ảnh thật",
     "prev": "Ảnh trước",
     "next": "Ảnh tiếp theo",
     "illustrationBadge": "Hình minh họa"
   },
   "why": {
-    "eyebrow": "Tại sao chọn Pega",
-    "title": "Năm giá trị, một lời hứa",
+    "eyebrow": "Tại Sao Chọn Pega Express",
+    "title": "5 Giá Trị – Một Cam Kết Đồng Hành",
     "items": {
       "speed": {
         "title": "Tốc độ",
-        "body": "Kho ngay khu sân bay giúp rút ngắn khâu tập kết hàng trước chuyến bay."
+        "body": "Kho tiếp nhận hàng tại khu vực sân bay Tân Sơn Nhất, hỗ trợ tập kết và xử lý hàng hóa nhanh chóng trước mỗi chuyến bay."
       },
       "trust": {
         "title": "Tin cậy",
-        "body": "Pháp nhân rõ ràng, MST công khai, giá tham khảo hiển thị trước khi gửi."
+        "body": "Thông tin doanh nghiệp rõ ràng, mã số thuế công khai, giá cước tham khảo minh bạch trước khi gửi."
       },
       "connect": {
         "title": "Kết nối",
-        "body": "12 tuyến quốc tế, tuyến đông lạnh và hỏa tốc nội địa trong một đầu mối."
+        "body": "12 tuyến vận chuyển quốc tế trọng điểm, kết hợp dịch vụ hàng đông lạnh và chuyển phát hỏa tốc nội địa."
       },
       "breakthrough": {
-        "title": "Bứt phá",
-        "body": "Báo giá tức thì, tra cứu một chạm — không phải chờ gọi lại mới biết giá."
+        "title": "Minh Bạch",
+        "body": "Tra cứu giá cước nhanh chóng, theo dõi hành trình từng kiện hàng và chủ động cập nhật thông tin vận chuyển."
       },
       "together": {
         "title": "Đồng hành",
-        "body": "Tư vấn hàng được/không được gửi theo từng nước trước khi bạn đóng thùng."
+        "body": "Tư vấn chi tiết về hàng hóa được phép gửi, quy định nhập khẩu và điều kiện vận chuyển theo từng quốc gia."
       }
     }
   },
@@ -165,7 +167,10 @@
       "food": "Thực phẩm khô",
       "cosmetics": "Mỹ phẩm",
       "medicine": "Thuốc / TPCN",
-      "liquid": "Chất lỏng"
+      "liquid": "Chất lỏng",
+      "electronics": "Thiết bị điện tử",
+      "frozen": "Thực phẩm đông lạnh",
+      "birdNest": "Yến sào"
     },
     "weight": "Cân nặng (kg)",
     "dimensions": "Kích thước thùng (cm)",
@@ -186,7 +191,7 @@
       "unknown_destination": "Vui lòng chọn nước đến.",
       "invalid_weight": "Nhập cân nặng lớn hơn 0.",
       "over_max_weight": "Lô hàng trên {max} kg — vui lòng liên hệ để được báo giá riêng.",
-      "contact_for_price": "Tuyến này chưa có bảng giá công khai — vui lòng liên hệ để được báo giá."
+      "contact_for_price": "Chưa có giá công khai cho lựa chọn này. Vui lòng liên hệ để được báo giá."
     },
     "empty": "Nhập nước đến và cân nặng để xem giá dự kiến."
   },
@@ -223,7 +228,8 @@
       "zalo": "Zalo",
       "placeholder": "Giữ chỗ"
     },
-    "rating": "{rating} trên 5 sao"
+    "rating": "{rating} trên 5 sao",
+    "googleLink": "Xem đánh giá trên Google Maps"
   },
   "faq": {
     "eyebrow": "Câu hỏi thường gặp",
@@ -343,7 +349,7 @@
     },
     "pricing": {
       "title": "Bảng giá gửi hàng quốc tế theo kg",
-      "h1": "Bảng giá gửi hàng quốc tế",
+      "h1": "Bảng Giá Cước",
       "description": "Bảng giá gửi hàng quốc tế từ TP.HCM: giá từ mỗi kg, thời gian giao dự kiến, tuyến đông lạnh và phụ phí.",
       "intro": "Gửi từ TP.HCM. Giá từ = mức giá/kg thấp nhất trong bảng giá của tuyến (thường áp dụng cho lô hàng lớn). Kiện nhỏ tính giá trọn gói — dùng công cụ báo giá để biết giá theo cân nặng.",
       "surcharges": "Phụ phí theo loại hàng",
@@ -431,18 +437,20 @@
   },
   "frozen": {
     "eyebrow": "Tuyến đông lạnh",
-    "title": "Gửi hàng đông lạnh đi Mỹ, Úc, Anh, Đức, Hàn, Đài",
-    "subtitle": "Hải sản, thực phẩm đông lạnh được giữ lạnh suốt hành trình. Giá từ mỗi kg, mức thấp nhất trong bảng giá.",
+    "title": "Cước Bay Đông Lạnh",
+    "subtitle": "Gửi hàng đông lạnh đi Mỹ, Úc, Đức, Hàn Quốc và Đài Loan.",
     "freeTitle": "Miễn phí đóng gói đông lạnh",
     "free": {
       "box": "Thùng xốp",
       "bag": "Túi giữ nhiệt",
       "gel": "Túi gel giữ nhiệt",
-      "freeze": "Cấp đông -18°C hai đầu"
+      "freeze": "Cấp đông -18°C hai đầu",
+      "vacuum": "Hút chân không"
     },
     "colRoute": "Tuyến",
     "minKg": "nhận từ {kg} kg",
     "contact": "Liên hệ báo giá",
     "cta": "Báo giá hàng đông lạnh"
-  }
+  },
+  "partners": "Đối Tác"
 }

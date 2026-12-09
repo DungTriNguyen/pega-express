@@ -54,7 +54,7 @@ export const pricingSchema = z.object({
   stepKg: z.number().positive(),
   /** Biên độ để hiển thị giá dạng khoảng "từ – đến" (phụ phí nhiên liệu, mùa cao điểm…) */
   rangeSpread: z.number().min(0).max(1),
-  surchargePerKg: z.record(z.enum(goodsTypes), z.number().min(0)),
+  surchargePerKg: z.partialRecord(z.enum(goodsTypes), z.number().min(0)),
   rates: z.record(
     z.string(),
     z.array(z.object({ upToKg: z.number().positive(), perKg: z.number().positive() })).min(1),

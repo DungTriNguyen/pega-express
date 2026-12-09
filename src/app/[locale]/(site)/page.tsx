@@ -5,10 +5,10 @@ import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { getRepositories } from "@/data";
 import { site, zaloUrl } from "@/shared/config/site";
-import { Section, FaqList, JsonLd, buttonClass, DemoNotice } from "@/shared/ui";
+import { Section, FaqList, JsonLd, buttonClass } from "@/shared/ui";
 import { Hero, TrustBar, ProcessSteps, CapabilityGallery, FinalCta } from "@/shared/sections";
 import { buildMetadata, faqSchema } from "@/shared/lib/seo";
-import { DeparturesBoard, FrozenRoutes, RouteMap } from "@/features/destinations";
+import { BirdNestRates, DeparturesBoard, FrozenRoutes, RouteMap } from "@/features/destinations";
 import { HeroCard } from "@/features/hero-card";
 import { QuoteCalculator } from "@/features/quote";
 import { TrackingForm } from "@/features/tracking";
@@ -45,6 +45,9 @@ export default async function HomePage({ params }: Props) {
       repos.content.faq(),
       repos.testimonials.list(),
     ]);
+  const googleReviews = testimonials.filter(
+    (review) => !review.demo && review.source === "google" && review.rating === 5,
+  );
   const zalo = zaloUrl();
   const heroImage = images.find((i) => i.id === "banner-2") ?? images[0]!;
   const faqItems = faq.map((f) => ({ id: f.id, q: f.q[locale], a: f.a[locale] }));
@@ -102,6 +105,7 @@ export default async function HomePage({ params }: Props) {
         }
       >
         <DeparturesBoard rows={boardRows} locale={locale} demo={pricing.demo} />
+        <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
       </Section>
 
       <Section
@@ -117,6 +121,8 @@ export default async function HomePage({ params }: Props) {
         }
       >
         <FrozenRoutes pricing={pricing} destinations={destinations} locale={locale} />
+        <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
+        <BirdNestRates />
       </Section>
 
       <Section
@@ -125,7 +131,7 @@ export default async function HomePage({ params }: Props) {
         title={t("services.title")}
         subtitle={t("services.subtitle")}
       >
-        <ul className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {services.map((s) => {
             const Icon = serviceIcons[s.icon];
             return (
@@ -188,6 +194,16 @@ export default async function HomePage({ params }: Props) {
         </ul>
       </Section>
 
+      <Section id="doi-tac" tone="alt" title={t("partners")}>
+        <ul className="grid gap-px border border-border bg-border sm:grid-cols-3 lg:grid-cols-5">
+          {["FedEx", "DHL", "UPS", "Viettel Post", "EMS"].map((partner) => (
+            <li key={partner} className="bg-surface p-5 text-center font-sub text-lg font-semibold">
+              {partner}
+            </li>
+          ))}
+        </ul>
+      </Section>
+
       <Section id="cong-cu" tone="alt" eyebrow={t("quickTools.eyebrow")} title={t("quickTools.title")}>
         <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
           <div className="border border-border bg-surface p-6 sm:p-8">
@@ -201,27 +217,23 @@ export default async function HomePage({ params }: Props) {
         </div>
       </Section>
 
-      {testimonials.length > 0 && (
-        <Section id="cam-nhan" eyebrow={t("testimonials.eyebrow")} title={t("testimonials.title")}>
-          {/* {testimonials.some((x) => x.demo) && (
-            <DemoNotice className="mb-6">{t("testimonials.placeholderNotice")}</DemoNotice>
-          )} */}
+      <Section id="cam-nhan" eyebrow={t("testimonials.eyebrow")} title={t("testimonials.title")}>
+        {googleReviews.length > 0 && (
           <TestimonialsCarousel
-            items={testimonials.map((x) => ({
-              id: x.id,
-              author: x.author,
-              destination: x.destination[locale],
-              rating: x.rating,
-              text: x.text[locale],
-              source: x.source,
-              demo: x.demo,
+            items={googleReviews.map((review) => ({
+              id: review.id,
+              author: review.author,
+              destination: review.destination[locale],
+              rating: review.rating,
+              text: review.text[locale],
+              source: review.source,
+              demo: review.demo,
             }))}
           />
-        </Section>
-      )}
-
-      <Section id="faq" tone="alt" eyebrow={t("faq.eyebrow")} title={t("faq.title")}>
-        <FaqList items={faqItems} />
+        )}
+        <a href={site.operatingAddress.mapsUrl} className={buttonClass("secondary", "md", "mt-4")}>
+          {t("testimonials.googleLink")} <ArrowRight aria-hidden className="size-4" />
+        </a>
       </Section>
 
       <FinalCta
@@ -243,6 +255,10 @@ export default async function HomePage({ params }: Props) {
           </>
         }
       />
+
+      <Section id="faq" tone="alt" className="py-10 sm:py-12" eyebrow={t("faq.eyebrow")} title={t("faq.title")}>
+        <FaqList items={faqItems} />
+      </Section>
     </>
   );
 }

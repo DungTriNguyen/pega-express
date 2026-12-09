@@ -65,17 +65,6 @@
         "vi": "Văn phòng và quầy nhận hàng: 431 Tân Sơn, Phường An Hội Tây, TP.HCM (gần sân bay Tân Sơn Nhất). Giờ làm việc 8:00–17:30.",
         "en": "Office and drop-off counter: 431 Tan Son, An Hoi Tay Ward, Ho Chi Minh City (near Tan Son Nhat airport). Open 8:00–17:30."
       }
-    },
-    {
-      "id": "faq-identity",
-      "q": {
-        "vi": "Pega Express có liên quan tới Pegasystems hay xe điện PEGA không?",
-        "en": "Is Pega Express related to Pegasystems or PEGA e-bikes?"
-      },
-      "a": {
-        "vi": "Không. Pega Express (CÔNG TY TNHH PEGA EXPRESS, MST 0319722024) là công ty chuyển phát và gửi hàng quốc tế tại TP.HCM, không liên quan tới phần mềm Pegasystems hay thương hiệu xe điện PEGA.",
-        "en": "No. Pega Express (PEGA EXPRESS COMPANY LIMITED, tax ID 0319722024) is a courier and international shipping company in Ho Chi Minh City, unrelated to Pegasystems software or the PEGA e-bike brand."
-      }
     }
   ],
   "meta": {
