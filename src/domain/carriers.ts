@@ -51,3 +51,20 @@ export function getCarrier(id: CarrierId): Carrier {
   if (!c) throw new Error(`Unknown carrier ${id}`);
   return c;
 }
+
+/**
+ * Mẫu mã vận đơn nội địa của Pega Express (hỏa tốc 5 thành phố).
+ * TODO(owner): điền định dạng mã nội địa thật khi Pega xác nhận. Khi còn rỗng,
+ * mã không thuộc hãng quốc tế nào được coi là "chưa nhận diện" và gợi ý tra qua Zalo.
+ */
+export const DOMESTIC_CODE_PATTERNS: readonly RegExp[] = [];
+
+export type ShipmentScope = "international" | "domestic" | "unknown";
+
+/** Tự nhận ra mã nội địa hay quốc tế từ một ô nhập duy nhất. Mẫu nội địa được ưu tiên. */
+export function detectShipmentScope(raw: string): ShipmentScope {
+  const code = normalizeTrackingCode(raw);
+  if (DOMESTIC_CODE_PATTERNS.some((p) => p.test(code))) return "domestic";
+  if (detectCarriers(code).length) return "international";
+  return "unknown";
+}
