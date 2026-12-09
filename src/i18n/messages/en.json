@@ -228,8 +228,7 @@
       "zalo": "Zalo",
       "placeholder": "Placeholder"
     },
-    "rating": "{rating} out of 5 stars",
-    "googleLink": "See reviews on Google Maps"
+    "rating": "{rating} out of 5 stars"
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -398,9 +397,43 @@
       "story": "Brand story",
       "storyText": "Pegasus — the winged horse — stands for the drive to overcome distance and time. The orange arc in our logo is the flight path that carries your parcels around the world.",
       "values": "Core values",
-      "approach": "For frozen food, we start with storage requirements and the rules at the destination. For product samples, we help choose packing materials that suit the size and fragility of the item.",
+      "approach": "From drop-off or pickup to delivery, shipment updates help you follow each stage. If a schedule changes, you can check the status with your tracking number or contact the Pega team for help.",
       "support": "Support along the way",
-      "supportText": "Arrange a pickup or bring your parcel to our counter. Once it ships, you can follow it with your tracking number and contact the Pega team with questions about any stage of delivery."
+      "supportText": "Arrange a pickup or bring your parcel to our counter. Once it ships, you can follow it with your tracking number and contact the Pega team with questions about any stage of delivery.",
+      "shippingTitle": "What can you send with Pega?",
+      "shippingIntro": "Gifts, product samples and frozen food each have different packing, timing and acceptance requirements.",
+      "exploreServices": "Explore our services",
+      "scenarios": {
+        "personal": {
+          "title": "Gifts for family and friends",
+          "body": "If you are sending clothing, gifts or dried food, tell Pega what is in the parcel and where it is going. The team can advise on destination rules and how to prepare the parcel."
+        },
+        "business": {
+          "title": "Product samples for partners",
+          "body": "If your samples are for approval or an exhibition, share the date your partner needs them. Pega can advise on estimated transit times and suitable protective packing."
+        },
+        "frozen": {
+          "title": "Frozen food",
+          "body": "For goods that need to stay cold, Pega checks whether the item and route can be accepted, then advises on vacuum sealing, insulated boxes and suitable cooling materials."
+        }
+      },
+      "prepareTitle": "What to prepare before shipping",
+      "prepareIntro": "These three details help Pega check the route, advise on packing and estimate the cost for your parcel.",
+      "preparation": {
+        "destination": {
+          "title": "Destination and deadline",
+          "body": "Have the destination country, city and postal code ready if available. If the recipient needs the parcel by a specific date, mention it when you ask for a quote."
+        },
+        "contents": {
+          "title": "Parcel contents",
+          "body": "List the items and quantities. Flag food, battery-powered devices, liquids and fragile items in advance so Pega can check the shipping requirements."
+        },
+        "measurements": {
+          "title": "Weight and dimensions",
+          "body": "Weigh the parcel and measure the length, width and height of the packed box. Dimensions help estimate the cost when a parcel is light but takes up a lot of space."
+        }
+      },
+      "viewProcess": "See how shipping works"
     },
     "contact": {
       "title": "Contact Pega Express",

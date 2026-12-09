@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight, Globe, MessageCircle, Package, Phone, Snowflake, Truck, Zap } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -32,6 +33,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const serviceIcons = { globe: Globe, zap: Zap, package: Package, truck: Truck, snowflake: Snowflake } as const;
 
+const partners = [
+  { name: "FedEx", logo: "fedex", width: 352, height: 98 },
+  { name: "DHL", logo: "dhl", width: 352, height: 49 },
+  { name: "UPS", logo: "ups", width: 108, height: 128 },
+  { name: "Viettel Post", logo: "viettel-post", width: 330, height: 128 },
+  { name: "EMS", logo: "ems", width: 352, height: 67 },
+] as const;
+
 export default async function HomePage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -45,9 +54,6 @@ export default async function HomePage({ params }: Props) {
       repos.content.faq(),
       repos.testimonials.list(),
     ]);
-  const googleReviews = testimonials.filter(
-    (review) => !review.demo && review.source === "google" && review.rating === 5,
-  );
   const zalo = zaloUrl();
   const heroImage = images.find((i) => i.id === "banner-2") ?? images[0]!;
   const faqItems = faq.map((f) => ({ id: f.id, q: f.q[locale], a: f.a[locale] }));
@@ -194,11 +200,25 @@ export default async function HomePage({ params }: Props) {
         </ul>
       </Section>
 
-      <Section id="doi-tac" tone="alt" title={t("partners")}>
-        <ul className="grid gap-px border border-border bg-border sm:grid-cols-3 lg:grid-cols-5">
-          {["FedEx", "DHL", "UPS", "Viettel Post", "EMS"].map((partner) => (
-            <li key={partner} className="bg-surface p-5 text-center font-sub text-lg font-semibold">
-              {partner}
+      <Section id="doi-tac" tone="inverse" title={t("partners")}>
+        <ul className="grid grid-cols-4 gap-3 md:grid-cols-5 lg:gap-5">
+          {partners.map(({ name, logo, width, height }) => (
+            <li
+              key={logo}
+              className="group relative col-span-2 grid min-h-24 place-items-center overflow-hidden rounded-sm bg-ivory-50 px-5 py-4 last:col-start-2 md:col-span-1 md:min-h-28 md:last:col-start-auto lg:min-h-32"
+            >
+              <Image
+                src={`/media/partners/${logo}.webp`}
+                width={width}
+                height={height}
+                alt={name}
+                unoptimized
+                className="h-12 w-full max-w-36 object-contain motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:-translate-y-1 motion-safe:group-hover:scale-105 lg:h-16"
+              />
+              <span
+                aria-hidden
+                className="pointer-events-none absolute inset-x-5 bottom-0 h-0.5 bg-brand opacity-0 group-hover:opacity-100 motion-safe:scale-x-50 motion-safe:transition-[transform,opacity] motion-safe:duration-300 motion-safe:group-hover:scale-x-100"
+              />
             </li>
           ))}
         </ul>
@@ -217,24 +237,21 @@ export default async function HomePage({ params }: Props) {
         </div>
       </Section>
 
-      <Section id="cam-nhan" eyebrow={t("testimonials.eyebrow")} title={t("testimonials.title")}>
-        {googleReviews.length > 0 && (
+      {testimonials.length > 0 && (
+        <Section id="cam-nhan" eyebrow={t("testimonials.eyebrow")} title={t("testimonials.title")}>
           <TestimonialsCarousel
-            items={googleReviews.map((review) => ({
-              id: review.id,
-              author: review.author,
-              destination: review.destination[locale],
-              rating: review.rating,
-              text: review.text[locale],
-              source: review.source,
-              demo: review.demo,
+            items={testimonials.map((x) => ({
+              id: x.id,
+              author: x.author,
+              destination: x.destination[locale],
+              rating: x.rating,
+              text: x.text[locale],
+              source: x.source,
+              demo: x.demo,
             }))}
           />
-        )}
-        <a href={site.operatingAddress.mapsUrl} className={buttonClass("secondary", "md", "mt-4")}>
-          {t("testimonials.googleLink")} <ArrowRight aria-hidden className="size-4" />
-        </a>
-      </Section>
+        </Section>
+      )}
 
       <FinalCta
         title={t("finalCta.title")}

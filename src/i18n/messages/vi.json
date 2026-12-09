@@ -228,8 +228,7 @@
       "zalo": "Zalo",
       "placeholder": "Giữ chỗ"
     },
-    "rating": "{rating} trên 5 sao",
-    "googleLink": "Xem đánh giá trên Google Maps"
+    "rating": "{rating} trên 5 sao"
   },
   "faq": {
     "eyebrow": "Câu hỏi thường gặp",
@@ -398,9 +397,43 @@
       "story": "Câu chuyện thương hiệu",
       "storyText": "Pegasus — thiên mã có cánh — tượng trưng cho khát vọng vượt giới hạn khoảng cách và thời gian. Vòng cung cam trên logo là đường bay đưa hàng của bạn đi khắp thế giới.",
       "values": "Giá trị cốt lõi",
-      "approach": "Với thực phẩm đông lạnh, việc chuẩn bị bắt đầu từ điều kiện bảo quản và quy định của nước đến. Với một kiện hàng mẫu, đội ngũ cùng người gửi chọn cách đóng gói phù hợp với kích thước và độ dễ vỡ của sản phẩm.",
+      "approach": "Từ khâu tiếp nhận đến lúc kiện hàng được giao, mỗi bước đều có thông tin để người gửi chủ động theo dõi. Nếu lịch trình thay đổi, bạn có thể dùng mã vận đơn để kiểm tra trạng thái hoặc nhờ Pega hỗ trợ.",
       "support": "Đồng hành cùng người gửi",
-      "supportText": "Bạn có thể hẹn lấy hàng tận nơi hoặc mang kiện đến quầy. Sau khi hàng được gửi đi, bạn có mã vận đơn để theo dõi và có thể liên hệ đội ngũ Pega khi cần hỏi về một chặng giao hàng."
+      "supportText": "Bạn có thể hẹn lấy hàng tận nơi hoặc mang kiện đến quầy. Sau khi hàng được gửi đi, bạn có mã vận đơn để theo dõi và có thể liên hệ đội ngũ Pega khi cần hỏi về một chặng giao hàng.",
+      "shippingTitle": "Pega hỗ trợ những chuyến hàng nào?",
+      "shippingIntro": "Quà gửi người thân, hàng mẫu cho đối tác và thực phẩm đông lạnh có yêu cầu khác nhau về đóng gói, thời gian và điều kiện tiếp nhận.",
+      "exploreServices": "Xem các dịch vụ",
+      "scenarios": {
+        "personal": {
+          "title": "Quà gửi người thân",
+          "body": "Với quần áo, quà tặng hoặc thực phẩm khô, hãy cho Pega biết từng món trong kiện và quốc gia nhận hàng. Đội ngũ sẽ tư vấn quy định của nước đến và cách chuẩn bị kiện phù hợp."
+        },
+        "business": {
+          "title": "Hàng mẫu cho đối tác",
+          "body": "Nếu gửi mẫu để khách duyệt hoặc kịp buổi trưng bày, hãy chia sẻ ngày đối tác cần nhận. Pega sẽ tư vấn thời gian vận chuyển dự kiến và cách chèn lót phù hợp với sản phẩm."
+        },
+        "frozen": {
+          "title": "Thực phẩm đông lạnh",
+          "body": "Với thực phẩm cần giữ lạnh, Pega kiểm tra loại hàng và tuyến có thể tiếp nhận, sau đó tư vấn cách hút chân không, đóng thùng xốp và dùng vật liệu giữ nhiệt phù hợp."
+        }
+      },
+      "prepareTitle": "Cần chuẩn bị gì trước khi gửi?",
+      "prepareIntro": "Ba thông tin dưới đây giúp Pega kiểm tra tuyến, tư vấn đóng gói và báo cước sát với kiện thực tế.",
+      "preparation": {
+        "destination": {
+          "title": "Điểm đến và thời hạn",
+          "body": "Chuẩn bị quốc gia, thành phố và mã bưu chính nếu có. Nếu người nhận cần hàng trước một ngày cụ thể, hãy trao đổi ngay khi hỏi cước."
+        },
+        "contents": {
+          "title": "Các món trong kiện",
+          "body": "Liệt kê tên và số lượng từng món. Báo trước nếu kiện có thực phẩm, thiết bị dùng pin, chất lỏng hoặc hàng dễ vỡ để Pega kiểm tra điều kiện gửi."
+        },
+        "measurements": {
+          "title": "Cân nặng và kích thước",
+          "body": "Cân kiện và đo chiều dài, rộng, cao của thùng đã đóng. Kích thước giúp ước tính cước khi kiện nhẹ nhưng chiếm nhiều chỗ."
+        }
+      },
+      "viewProcess": "Xem quy trình gửi hàng"
     },
     "contact": {
       "title": "Liên hệ Pega Express",
