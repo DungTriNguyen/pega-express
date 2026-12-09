@@ -1,7 +1,10 @@
 import { cn } from "@/shared/lib/utils";
 
 /**
- * Logo ngang. Bản màu cho nền sáng, bản âm trắng cho nền tối (guideline trang 12).
+ * Logo ngang. Bản màu cho nền sáng, bản âm trắng cho nền tối (guideline trang 12),
+ * bản màu-trên-nền-tối (cánh cam gradient, ngựa + EXPRESS trắng) cho theme tối.
+ * - "auto": theme sáng → màu, theme tối → màu-trên-nền-tối (header).
+ * - "white": theme sáng → trắng, theme tối → màu-trên-nền-tối (footer luôn nền tối).
  * TODO(brand): thay bằng SVG xuất từ "LOGO PEGA - DONE.ai" khi có (plan mục 2.5).
  * Tỉ lệ ảnh gốc ≈ 3.7 : 1.
  */
@@ -29,11 +32,10 @@ export function Logo({
     />
   );
   if (variant === "color") return <span className={cn("block h-10", className)}>{img("logo-horizontal")}</span>;
-  if (variant === "white") return <span className={cn("block h-10", className)}>{img("logo-horizontal-white")}</span>;
   return (
     <span className={cn("block h-10", className)}>
-      {img("logo-horizontal", "dark:hidden")}
-      {img("logo-horizontal-white", "hidden dark:block")}
+      {img(variant === "white" ? "logo-horizontal-white" : "logo-horizontal", "dark:hidden")}
+      {img("logo-horizontal-dark", "hidden dark:block")}
     </span>
   );
 }
