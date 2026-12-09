@@ -1,16 +1,5 @@
 {
   "data": {
-    "banner-2": {
-      "width": 1870,
-      "height": 841,
-      "widths": [
-        480,
-        768,
-        1280,
-        1870
-      ],
-      "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAcAA4BaJYwCdADdKr+4VoAA/vFjJydzJ52k6cVKPDgt58/vSJDaws0E3UAjCu1iTvwZZAlDav4uAAA="
-    },
     "company": {
       "width": 1122,
       "height": 1402,
@@ -32,15 +21,6 @@
       ],
       "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoQAAwAA4BaJbACdAEU7mFBzsAAzfAo1BOxqlPyRXV4THZibwwPXP8yznOMXjjGQ6cuonSnJrwDkSZia7EDFLEXZ7yWSz6PJsS/46tROyNKfnrfT5dMVVNf7fh+plmIAAA="
     },
-    "men-caculator": {
-      "width": 768,
-      "height": 1376,
-      "widths": [
-        480,
-        768
-      ],
-      "blurDataURL": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADQBACdASoQAB0APu1kqk4ppaQiMAgBMB2JYgCdMoBOAbSs+5wYwil0V3fm8gKi6AD+w9cBBSx7bf688fjCic4WDZ0cXglJ0sXRGFDg/W6uwskPP8Vg4/DKPystq31BoczQuKTExUUo3k8YSxiULjVdhiKfC8kkI08I4SvXsVHdiCGy0hKEt7SjH6zPKvfdju5kcG0V+cDlhYlI3RdQhyymbSNmnIPFTjg0j56B/2T4Q3OMXxf5GiFhhjRE985gA0r0jDl5fLz5peS2K8w/eQgA"
-    },
     "men-truck": {
       "width": 768,
       "height": 1376,
@@ -49,16 +29,6 @@
         768
       ],
       "blurDataURL": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwAwCdASoQAB0APu1kqU2ppaQiMAgBMB2JYwAdoAAmwdt0N07AAADLFp+SsyOCKxXF9GV6LeJa7pmITkOKhhFnFbDeh07rOhp1OzFRjtbIyGv86ma9z0bWKa85W/xYs62uw/Qnmzyy3aJqUDTDOcK10rHJ3+7RsO+gSbxOkePFBbRl6Q5RYSi/oa+85ROz+ZAQ5r3hX5rRh+m6s0MDoAAA"
-    },
-    "pega-company": {
-      "width": 937,
-      "height": 1679,
-      "widths": [
-        480,
-        768,
-        937
-      ],
-      "blurDataURL": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBACdASoQAB0APu1orU6ppiSiMAgBMB2JYwCdMoACdbxYwbPG5Mcm2TIAAP7WtScDmAEHoFkzgTSVHtHt4XIg6bOYRXhByxCht6USf3wbyYN/eWxm5MVcF58YBFv18Eowp8TnYuUlUrnryjZbZ8swRk/L4iGM/MODrnOjHNxAvjLAcMj+uD3lihLztsiKiLyhyUWNNAA="
     },
     "banner": {
       "width": 1672,
@@ -82,16 +52,27 @@
       ],
       "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAkAA4BaJbACdAEf/SO2PhYgAPzYyW63dXIo26UZnSG6qRlof3QPaE3eQnb0iWKeFzyc7/EvcOb/eUs3uf8n6X/T1cmj0hZ2ryJAAAA="
     },
-    "container": {
-      "width": 1536,
-      "height": 1024,
+    "banner-2": {
+      "width": 1870,
+      "height": 841,
       "widths": [
         480,
         768,
         1280,
-        1536
+        1870
       ],
-      "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAAsAA4BaJZQCw7YtfsZb7pUQAP7ENfgCbGArUg61GhtoF3yEcWjNY+GJuWH7upYrkG2Kwk+VP7qyTtXlqG5DTiezKsotb9nkPQzswaq6EyJy5VjgX7RB2wZOSIm4AAA="
+      "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAcAA4BaJYwCdADdKr+4VoAA/vFjJydzJ52k6cVKPDgt58/vSJDaws0E3UAjCu1iTvwZZAlDav4uAAA="
+    },
+    "pegaairline": {
+      "width": 1588,
+      "height": 991,
+      "widths": [
+        480,
+        768,
+        1280,
+        1588
+      ],
+      "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAoAA4BaJYwCdAEObePcSqAA/eNS1oA4+JJbVrWOOr2hAcEOiEiy1gTc9G0soZHGzv0YhDfBar+Ek4GoKFgA"
     }
   }
 }

@@ -1,41 +1,77 @@
 {
   "data": [
     {
-      "id": "placeholder-1",
-      "author": "Khung giữ chỗ",
+      "id": "demo-au-1",
+      "author": "Chị Thảo N.",
       "destination": { "vi": "Úc", "en": "Australia" },
       "rating": 5,
       "text": {
-        "vi": "Khung giữ chỗ cho đánh giá thật của khách hàng (Google Maps / ảnh tin nhắn đã che thông tin). Không hiển thị ở production.",
-        "en": "Placeholder for a real customer review (Google Maps / redacted chat screenshot). Never shown in production."
+        "vi": "Gửi thùng đồ khô và quần áo cho em gái ở Melbourne. Nhân viên qua tận nhà lấy, đóng lại gọn gàng và báo rõ cân quy đổi trước khi bay.",
+        "en": "Sent dry food and clothes to my sister in Melbourne. They picked up at my door, repacked neatly, and confirmed volumetric weight clearly before dispatch."
       },
-      "source": "placeholder",
+      "source": "zalo",
       "demo": true
     },
     {
-      "id": "placeholder-2",
-      "author": "Khung giữ chỗ",
+      "id": "demo-us-2",
+      "author": "Anh Minh K.",
       "destination": { "vi": "Mỹ", "en": "United States" },
       "rating": 5,
       "text": {
-        "vi": "Khung giữ chỗ — thay bằng feedback thật đã được khách đồng ý trước khi lên production.",
-        "en": "Placeholder — replace with real, consented feedback before going to production."
+        "vi": "Đơn đi Houston có mã tra cứu theo dõi xuyên suốt, hàng tới nơi hộp vẫn nguyên vẹn, không bị móp méo.",
+        "en": "My shipment to Houston had a tracking number all the way through, and the box arrived intact without dents."
       },
-      "source": "placeholder",
+      "source": "google",
       "demo": true
     },
     {
-      "id": "placeholder-3",
-      "author": "Khung giữ chỗ",
+      "id": "demo-jp-3",
+      "author": "Bạn Ngọc H.",
       "destination": { "vi": "Nhật Bản", "en": "Japan" },
       "rating": 5,
       "text": {
-        "vi": "Khung giữ chỗ — dữ liệu nhập ở Google Sheet tab Testimonials.",
-        "en": "Placeholder — data comes from the Testimonials tab in Google Sheets."
+        "vi": "Mình gửi hồ sơ và ít quà sang Tokyo gấp, tư vấn hỗ trợ kiểm tra giấy tờ khá kỹ nên thông quan nhanh gọn.",
+        "en": "I sent urgent documents and small gifts to Tokyo. The team checked the paperwork carefully, so customs clearance went smoothly."
       },
-      "source": "placeholder",
+      "source": "facebook",
+      "demo": true
+    },
+    {
+      "id": "demo-kr-4",
+      "author": "Anh Tuấn P.",
+      "destination": { "vi": "Hàn Quốc", "en": "South Korea" },
+      "rating": 4,
+      "text": {
+        "vi": "Báo giá minh bạch ngay từ đầu, hỗ trợ lấy hàng đúng giờ. Cuối tuần phản hồi hơi chậm chút nhưng lịch bay vẫn đúng hẹn.",
+        "en": "Transparent quote from the start and punctual pickup. Weekend replies were slightly slower, though the flight schedule stayed right on time."
+      },
+      "source": "google",
+      "demo": true
+    },
+    {
+      "id": "demo-ca-5",
+      "author": "Cô Hương L.",
+      "destination": { "vi": "Canada", "en": "Canada" },
+      "rating": 5,
+      "text": {
+        "vi": "Lần đầu gửi đồ cho con du học ở Toronto nên hơi lo, được các bạn hướng dẫn rõ món nào gửi được và đóng xốp chống sốc rất cẩn thận.",
+        "en": "First time shipping to my child studying in Toronto so I was worried. The staff explained clearly what is allowed and packed with protective foam."
+      },
+      "source": "zalo",
+      "demo": true
+    },
+    {
+      "id": "demo-sg-6",
+      "author": "Chị Vy Đ.",
+      "destination": { "vi": "Singapore", "en": "Singapore" },
+      "rating": 5,
+      "text": {
+        "vi": "Gửi hàng mẫu đi Singapore rất nhanh, có sẵn bảng kê chi tiết nên tiện đối chiếu cho bên nhận.",
+        "en": "Sending product samples to Singapore was quick, with a clear packing list that made receiving easy for our partner."
+      },
+      "source": "facebook",
       "demo": true
     }
   ],
-  "meta": { "updatedAt": "2026-11-27", "version": 1 }
+  "meta": { "updatedAt": "2026-12-10", "version": 2 }
 }

@@ -1,15 +1,6 @@
 {
   "data": [
     {
-      "id": "banner-2",
-      "file": "banner-2.webp",
-      "real": false,
-      "alt": {
-        "vi": "Hình minh họa: xe đầu kéo Pega Express tại cảng, phía sau là tàu container và máy bay",
-        "en": "Illustration: a Pega Express truck at the port with a container ship and a plane behind"
-      }
-    },
-    {
       "id": "company",
       "file": "company.webp",
       "real": false,
@@ -18,6 +9,7 @@
         "en": "Illustration: the Pega Express team in front of the 431 Tan Son office"
       }
     },
+
     {
       "id": "ware-house",
       "file": "ware-house.webp",
@@ -28,30 +20,12 @@
       }
     },
     {
-      "id": "men-caculator",
-      "file": "men-caculator.webp",
-      "real": false,
-      "alt": {
-        "vi": "Hình minh họa: nhân viên cân thùng hàng trước khi gửi",
-        "en": "Illustration: a staff member weighing a parcel before shipping"
-      }
-    },
-    {
       "id": "men-truck",
       "file": "men-truck.webp",
       "real": false,
       "alt": {
         "vi": "Hình minh họa: nhân viên mang thùng hàng ra xe van Pega Express",
         "en": "Illustration: a staff member carrying a parcel to a Pega Express van"
-      }
-    },
-    {
-      "id": "pega-company",
-      "file": "pega-company.webp",
-      "real": false,
-      "alt": {
-        "vi": "Hình minh họa: thùng hàng Pega Express chờ gửi tại văn phòng",
-        "en": "Illustration: Pega Express parcels waiting to ship at the office"
       }
     },
     {
@@ -73,12 +47,21 @@
       }
     },
     {
-      "id": "container",
-      "file": "container.webp",
+      "id": "banner-2",
+      "file": "banner-2.webp",
       "real": false,
       "alt": {
-        "vi": "Hình minh họa: container lạnh mang logo Pega Express cho hàng đông lạnh",
-        "en": "Illustration: a Pega Express refrigerated container for frozen goods"
+        "vi": "Hình minh họa: xe đầu kéo Pega Express tại cảng, phía sau là tàu container và máy bay",
+        "en": "Illustration: a Pega Express truck at the port with a container ship and a plane behind"
+      }
+    },
+    {
+      "id": "pegaairline",
+      "file": "pegaairline.webp",
+      "real": false,
+      "alt": {
+        "vi": "Hình minh họa: xe đầu kéo Pega Express tại cảng, phía sau là tàu container và máy bay",
+        "en": "Illustration: a Pega Express truck at the port with a container ship and a plane behind"
       }
     }
   ],

@@ -224,7 +224,7 @@ export default async function HomePage({ params }: Props) {
         </ul>
       </Section>
 
-      <Section id="cong-cu" tone="alt" eyebrow={t("quickTools.eyebrow")} title={t("quickTools.title")}>
+      {/* <Section id="cong-cu" tone="alt" eyebrow={t("quickTools.eyebrow")} title={t("quickTools.title")}>
         <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
           <div className="border border-border bg-surface p-6 sm:p-8">
             <h3 className="mb-5 font-sub text-lg font-semibold">{t("heroCard.tabQuote")}</h3>
@@ -235,7 +235,7 @@ export default async function HomePage({ params }: Props) {
             <TrackingForm zaloUrl={zalo} />
           </div>
         </div>
-      </Section>
+      </Section> */}
 
       {testimonials.length > 0 && (
         <Section id="cam-nhan" eyebrow={t("testimonials.eyebrow")} title={t("testimonials.title")}>

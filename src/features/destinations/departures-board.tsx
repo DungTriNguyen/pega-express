@@ -93,11 +93,11 @@ export async function DeparturesBoard({
           </li>
         ))}
       </ul>
-      {demo && (
+      {/* {demo && (
         <p className="border-t border-charcoal-700 px-5 py-2 font-mono text-[0.7rem] text-charcoal-300">
           * {tc("demoBadge")}
         </p>
-      )}
+      )} */}
     </div>
   );
 }

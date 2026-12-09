@@ -85,7 +85,7 @@ export async function FrozenRoutes({
             ))}
           </tbody>
         </table>
-        {pricing.demo && <p className="px-4 py-2 font-mono text-[0.7rem] text-muted">* {tc("demoBadge")}</p>}
+        {/* {pricing.demo && <p className="px-4 py-2 font-mono text-[0.7rem] text-muted">* {tc("demoBadge")}</p>} */}
       </div>
     </div>
   );

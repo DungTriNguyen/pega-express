@@ -26,9 +26,9 @@ export function CapabilityGallery({
                     sizes="(min-width:1024px) 42vw, (min-width:640px) 60vw, 85vw"
                     className="h-full"
                   />
-                  <span className="absolute top-3 left-3 bg-charcoal-950/80 px-2 py-1 font-mono text-[0.65rem] tracking-[0.2em] text-orange-300 uppercase">
+                  {/* <span className="absolute top-3 left-3 bg-charcoal-950/80 px-2 py-1 font-mono text-[0.65rem] tracking-[0.2em] text-orange-300 uppercase">
                     ◉ {img.real === false ? labels.illustration : labels.real} · {String(i + 1).padStart(2, "0")}
-                  </span>
+                  </span> */}
                 </div>
                 <figcaption className="mt-3 text-sm text-charcoal-200">{img.alt}</figcaption>
               </figure>

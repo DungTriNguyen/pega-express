@@ -6,7 +6,7 @@ export type ResponsiveImageData = {
   height: number;
   widths: number[];
   blurDataURL: string;
-  alt: string;
+  alt?: string;
   /** false = hình minh họa (không phải ảnh chụp thật) — hiển thị nhãn tương ứng */
   real?: boolean;
 };
