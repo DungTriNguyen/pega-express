@@ -5,7 +5,7 @@ import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { getRepositories } from "@/data";
 import { goodsTypes } from "@/domain/schemas";
-import { PageHeader, Section, buttonClass } from "@/shared/ui";
+import { Eyebrow, PageHeader, Section, buttonClass } from "@/shared/ui";
 import { messengerUrl, zaloUrl } from "@/shared/config/site";
 import { buildMetadata } from "@/shared/lib/seo";
 import { formatDate, formatVnd } from "@/shared/lib/utils";
@@ -33,6 +33,7 @@ export default async function PricingPage({ params }: Props) {
   const t = await getTranslations();
   const { pricing, destinations, boardRows } = await loadQuoteData(locale);
   const meta = await (await getRepositories()).pricing.meta();
+  const ratesUpdated = t("routes.updated", { date: formatDate(meta.updatedAt, locale) });
 
   return (
     <>
@@ -48,7 +49,7 @@ export default async function PricingPage({ params }: Props) {
           />
         }
       />
-      <Section title={t("routes.title")}>
+      <Section eyebrow={t("routes.eyebrow")} title={t("routes.title")}>
         {pricing.validUntil && (
           <p className="mb-4 font-mono text-sm text-muted">
             {t("pages.pricing.validUntil", { date: formatDate(pricing.validUntil, locale) })}
@@ -106,13 +107,25 @@ export default async function PricingPage({ params }: Props) {
 
         <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
         <PriceContact zaloUrl={zaloUrl()} messengerUrl={messengerUrl()} location="pricing_table" />
-        <h2 id="dong-lanh" className="mt-14 font-display text-display-md font-bold uppercase">
-          {t("frozen.title")}
-        </h2>
-        <p className="mt-2 mb-6 max-w-2xl text-muted">{t("frozen.subtitle")}</p>
-        <FrozenRoutes pricing={pricing} destinations={destinations} locale={locale} />
-        <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
-        <BirdNestRates />
+        <div id="dong-lanh" className="mt-16 scroll-mt-24">
+          <Eyebrow>{t("frozen.eyebrow")}</Eyebrow>
+          <h2 className="mt-3 font-display text-display-md font-bold uppercase">{t("frozen.title")}</h2>
+          <p className="mt-2 max-w-2xl text-muted">{t("frozen.subtitle")}</p>
+          <p className="mt-2 mb-6 font-mono text-xs text-muted">{ratesUpdated}</p>
+          <FrozenRoutes pricing={pricing} destinations={destinations} locale={locale} />
+          <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
+          <PriceContact zaloUrl={zaloUrl()} messengerUrl={messengerUrl()} location="pricing_frozen" />
+        </div>
+
+        <div id="yen-sao" className="mt-16 scroll-mt-24">
+          <Eyebrow>{t("birdNest.eyebrow")}</Eyebrow>
+          <h2 className="mt-3 font-display text-display-md font-bold uppercase">{t("birdNest.title")}</h2>
+          <p className="mt-2 max-w-2xl text-muted">{t("birdNest.subtitle")}</p>
+          <p className="mt-2 mb-6 font-mono text-xs text-muted">{ratesUpdated}</p>
+          <BirdNestRates pricing={pricing} locale={locale} />
+          <p className="mt-2 text-sm text-muted">{t("routes.priceNotice")}</p>
+          <PriceContact zaloUrl={zaloUrl()} messengerUrl={messengerUrl()} location="pricing_bird_nest" />
+        </div>
 
         <h2 className="mt-14 font-display text-display-md font-bold uppercase">{t("pages.pricing.surcharges")}</h2>
         <table className="mt-4 w-full max-w-xl border-collapse text-left">

@@ -89,6 +89,54 @@
       ]
     },
     {
+      "id": "special-goods",
+      "slug": {
+        "vi": "hang-kho-hang-dac-thu-yen-sao",
+        "en": "dry-food-special-goods-birds-nest"
+      },
+      "icon": "package",
+      "name": {
+        "vi": "Hàng Khó, Hàng Đặc Thù & Yến Sào Có Bảo Hiểm",
+        "en": "Hard-to-Ship Goods, Special Goods & Insured Bird’s Nest"
+      },
+      "short": {
+        "vi": "Thuốc, thực phẩm chức năng, mỹ phẩm, đặc sản Việt và yến sào có bảo hiểm đền bù, được tư vấn kỹ trước khi gửi.",
+        "en": "Medicine, supplements, cosmetics, Vietnamese specialties and insured bird’s nest, with advice before you ship."
+      },
+      "body": [
+        {
+          "vi": "Hàng khó là những mặt hàng cần kiểm tra kỹ điều kiện nhập khẩu như thuốc tây, thực phẩm chức năng, mỹ phẩm, hàng thương hiệu, chất lỏng hoặc sản phẩm có pin. Pega Express có tuyến riêng cho hàng khó (ví dụ tuyến Mỹ nhận cả thuốc, thực phẩm chức năng, mỹ phẩm) và báo trước phụ thu, cách đóng gói trước khi nhận hàng.",
+          "en": "Hard-to-ship goods are items whose import rules need careful checking, such as medicine, supplements, cosmetics, branded goods, liquids or products with batteries. Pega Express runs dedicated services for them (for example, our US service accepts medicine, supplements and cosmetics) and tells you any surcharge and packing requirement before pickup."
+        },
+        {
+          "vi": "Hàng đặc thù là đặc sản và thực phẩm Việt Nam như mắm, đồ khô, bánh mứt, hàng có thành phần đặc biệt. Mỗi nước có quy định riêng, nên nhân viên Pega kiểm tra từng món và hướng dẫn đóng gói kín, chống rò rỉ để hàng thông quan thuận lợi.",
+          "en": "Special goods are Vietnamese specialties and foods such as fish sauce, dried goods, sweets and items with special ingredients. Every country has its own rules, so Pega checks each item and shows you how to seal and pack it to clear customs smoothly."
+        },
+        {
+          "vi": "Yến sào gửi đi Mỹ, Canada, Úc và châu Âu có bảo hiểm đền bù: hàng không thông quan được, thất lạc hoặc mất thì đền 3.000.000đ/100g yến (30 triệu/kg). Áp dụng cho yến nguyên chất, đóng nguyên hộp 100g và thanh toán trước khi gửi.",
+          "en": "Bird’s nest shipped to the US, Canada, Australia and Europe is insured: if it fails customs clearance, is lost or goes missing, we pay 3,000,000 VND per 100 g (30 million VND/kg). Applies to pure bird’s nest in sealed 100 g boxes, paid before shipping."
+        }
+      ],
+      "points": [
+        {
+          "vi": "Tư vấn quy định nhập khẩu và phụ thu theo từng nước đến.",
+          "en": "Advice on import rules and surcharges for each destination."
+        },
+        {
+          "vi": "Yến sào có bảo hiểm, đền 3.000.000đ/100g nếu không thông quan hoặc thất lạc.",
+          "en": "Insured bird’s nest: 3,000,000 VND per 100 g if it fails customs or is lost."
+        },
+        {
+          "vi": "Đóng gói kín, chống rò rỉ theo chuẩn hàng không.",
+          "en": "Sealed, leak-proof packing to air freight standards."
+        },
+        {
+          "vi": "Báo giá theo thông tin kiện hàng.",
+          "en": "Quotes based on your shipment details."
+        }
+      ]
+    },
+    {
       "id": "domestic",
       "slug": {
         "vi": "chuyen-phat-hoa-toc-noi-dia",
@@ -173,38 +221,6 @@
         {
           "vi": "Quầy giao dịch tại 431 Tân Sơn, thuận tiện di chuyển đến sân bay Tân Sơn Nhất.",
           "en": "Drop-off is available at 431 Tan Son, near Tan Son Nhat Airport."
-        }
-      ]
-    },
-    {
-      "id": "special-goods",
-      "slug": {
-        "vi": "hang-kho-hang-dac-thu-yen-sao",
-        "en": "dry-food-special-goods-birds-nest"
-      },
-      "icon": "package",
-      "name": {
-        "vi": "Hàng Khô, Hàng Đặc Thù & Yến Sào",
-        "en": "Dry Food, Special Goods & Edible Bird’s Nest"
-      },
-      "short": {
-        "vi": "Tư vấn điều kiện gửi, đóng gói và báo giá theo loại hàng và nước đến.",
-        "en": "Get advice on shipping requirements, packing and rates for your goods and destination."
-      },
-      "body": [
-        {
-          "vi": "Khi gửi hàng khô, hàng đặc thù hoặc yến sào, hãy cung cấp loại hàng, cân nặng và nước đến để Pega kiểm tra điều kiện nhận gửi và báo giá cho kiện hàng.",
-          "en": "For dry food, special goods or edible bird’s nest, tell Pega what you are sending, its weight and destination so we can check acceptance requirements and provide a quote."
-        }
-      ],
-      "points": [
-        {
-          "vi": "Tư vấn quy định nhập khẩu theo nước đến.",
-          "en": "Get help with destination-specific import requirements."
-        },
-        {
-          "vi": "Báo giá theo thông tin kiện hàng.",
-          "en": "Request a quote based on your shipment details."
         }
       ]
     }

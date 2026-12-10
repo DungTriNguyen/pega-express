@@ -16,6 +16,8 @@ type Props = {
   eyebrow?: string;
   title?: string;
   subtitle?: string;
+  /** Dòng chữ nhỏ dưới phụ đề (vd. ngày cập nhật bảng giá) */
+  note?: string;
   headingLevel?: "h1" | "h2";
   className?: string;
   children: ReactNode;
@@ -28,6 +30,7 @@ export function Section({
   eyebrow,
   title,
   subtitle,
+  note,
   headingLevel = "h2",
   className,
   actions,
@@ -57,6 +60,16 @@ export function Section({
               {subtitle && (
                 <p className={cn("mt-4 max-w-2xl text-lg", tone === "inverse" ? "text-charcoal-200" : "text-muted")}>
                   {subtitle}
+                </p>
+              )}
+              {note && (
+                <p
+                  className={cn(
+                    "mt-2 font-mono text-xs tracking-wide",
+                    tone === "inverse" ? "text-charcoal-300" : "text-muted",
+                  )}
+                >
+                  {note}
                 </p>
               )}
             </div>

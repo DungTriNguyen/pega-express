@@ -37,3 +37,7 @@ export const zaloUrl = () =>
   process.env.NEXT_PUBLIC_ZALO_OA_URL || `https://zalo.me/${site.phone.e164.replace("+84", "0")}`;
 
 export const messengerUrl = () => process.env.NEXT_PUBLIC_MESSENGER_URL || "https://m.me/pegaexpress";
+
+/** WhatsApp dùng chung số hotline (theo bảng giá Pega: Hotline / Zalo / WhatsApp 0773.10.89.89) */
+export const whatsappUrl = () =>
+  process.env.NEXT_PUBLIC_WHATSAPP_URL || `https://wa.me/${site.phone.e164.replace("+", "")}`;

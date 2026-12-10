@@ -1,3 +1,6 @@
+/** Hệ số quy đổi thể tích hay gặp — mỗi nước / hãng quy định một hệ số (Pega tư vấn theo tuyến). */
+export const VOLUMETRIC_DIVISORS = [4000, 5000, 6000] as const;
+
 /** Khối lượng quy đổi (thể tích) theo chuẩn chuyển phát hàng không: D × R × C (cm) / hệ số. */
 export function volumetricWeightKg(
   dims: { lengthCm: number; widthCm: number; heightCm: number },
