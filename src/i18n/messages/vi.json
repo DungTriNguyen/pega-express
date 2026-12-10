@@ -90,7 +90,7 @@
     "subtitle": "12 tuyến chính – 200+ quốc gia và vùng lãnh thổ – giá cước công khai, minh bạch.",
     "colDestination": "Điểm đến",
     "colCode": "Mã",
-    "colPrice": "Giá từ",
+    "colPrice": "Giá ưu đãi",
     "colTransit": "Thời gian dự kiến",
     "colAction": "",
     "viewRoute": "Xem tuyến",
@@ -106,7 +106,7 @@
     "title": "Cần giá chính xác cho kiện hàng của bạn?",
     "body": "Nhắn cân nặng, kích thước và nước đến, Pega báo giá sớm nhất.",
     "zalo": "Nhắn Zalo",
-    "messenger": "Nhắn Messenger",
+    "messenger": "Nhắn Facebook",
     "newTab": "(mở tab mới)",
     "whatsapp": "Nhắn WhatsApp"
   },
@@ -544,6 +544,12 @@
     "error": {
       "title": "Có lỗi xảy ra",
       "body": "Hệ thống đang gặp sự cố. Vui lòng thử lại hoặc gọi/Zalo cho chúng tôi."
+    },
+    "birdNest": {
+      "title": "Bảng giá gửi yến sào đi Mỹ, Canada, Úc, Châu Âu – có bảo hiểm",
+      "h1": "Bảng giá gửi yến sào có bảo hiểm",
+      "description": "Bảng giá ưu đãi gửi yến sào từ TP.HCM đi Mỹ, Canada, Úc và châu Âu theo kg yến, trọn gói, có bảo hiểm đền 3.000.000đ/100g nếu không thông quan hoặc thất lạc.",
+      "breadcrumb": "Yến sào"
     }
   },
   "frozen": {
@@ -577,6 +583,10 @@
       "eu": "Châu Âu"
     },
     "caption": "Bảng giá gửi yến sào có bảo hiểm (VND, giá trọn gói)",
-    "conditions": "Điều kiện: yến nguyên chất, không tẩm hóa chất, đóng nguyên hộp 100g, thanh toán trước khi gửi."
+    "conditions": "Điều kiện: yến nguyên chất, không tẩm hóa chất, đóng nguyên hộp 100g, thanh toán trước khi gửi.",
+    "fromLabel": "Giá ưu đãi từ",
+    "fromUnit": "/ 0,5 kg yến, trọn gói",
+    "viewTable": "Xem bảng giá yến sào",
+    "destinations": "Mỹ · Canada · Úc · Châu Âu"
   }
 }

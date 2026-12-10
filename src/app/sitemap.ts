@@ -25,6 +25,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPaths: [Href, number][] = [
     ["/", 1],
     ["/bang-gia", 0.9],
+    ["/bang-gia/yen-sao", 0.8],
     ["/bao-gia", 0.9],
     ["/tuyen", 0.8],
     ["/dich-vu", 0.7],

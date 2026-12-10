@@ -9,7 +9,7 @@ import { Eyebrow, PageHeader, Section, buttonClass } from "@/shared/ui";
 import { messengerUrl, zaloUrl } from "@/shared/config/site";
 import { buildMetadata } from "@/shared/lib/seo";
 import { formatDate, formatVnd } from "@/shared/lib/utils";
-import { BirdNestRates, FrozenRoutes } from "@/features/destinations";
+import { BirdNestSummary, FrozenRoutes } from "@/features/destinations";
 import { PriceContact } from "@/features/price-contact";
 import { PageCrumbs } from "../_lib/crumbs";
 import { loadQuoteData } from "../_lib/page-data";
@@ -122,9 +122,7 @@ export default async function PricingPage({ params }: Props) {
           <h2 className="mt-3 font-display text-display-md font-bold uppercase">{t("birdNest.title")}</h2>
           <p className="mt-2 max-w-2xl text-muted">{t("birdNest.subtitle")}</p>
           <p className="mt-2 mb-6 font-mono text-xs text-muted">{ratesUpdated}</p>
-          <BirdNestRates pricing={pricing} locale={locale} />
-          <p className="mt-2 text-sm text-muted">{t("routes.priceNotice")}</p>
-          <PriceContact zaloUrl={zaloUrl()} messengerUrl={messengerUrl()} location="pricing_bird_nest" />
+          <BirdNestSummary pricing={pricing} locale={locale} />
         </div>
 
         <h2 className="mt-14 font-display text-display-md font-bold uppercase">{t("pages.pricing.surcharges")}</h2>

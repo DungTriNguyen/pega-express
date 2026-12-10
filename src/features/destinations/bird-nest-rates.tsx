@@ -1,7 +1,8 @@
-import { ShieldCheck } from "lucide-react";
+import { ArrowRight, ShieldCheck } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import type { Pricing } from "@/domain/schemas";
+import { buttonClass } from "@/shared/ui";
 import { formatVnd } from "@/shared/lib/utils";
 
 /**
@@ -57,6 +58,41 @@ export async function BirdNestRates({ pricing, locale }: { pricing: Pricing; loc
         </Link>
       )}
       <p className="mt-4 text-sm text-muted">{t("conditions")}</p>
+    </div>
+  );
+}
+
+/**
+ * Bản tóm tắt cho trang chủ / trang Bảng giá: giá ưu đãi thấp nhất + đền bù + nút sang trang bảng giá riêng.
+ * Bảng đầy đủ chỉ nằm ở /bang-gia/yen-sao để tránh trùng nội dung.
+ */
+export async function BirdNestSummary({ pricing, locale }: { pricing: Pricing; locale: "vi" | "en" }) {
+  const t = await getTranslations("birdNest");
+  // Mốc nhỏ nhất (0,5 kg yến), lấy vùng rẻ nhất
+  const first = pricing.birdNest?.rows[0];
+  const from = first?.prices.length ? Math.min(...first.prices) : undefined;
+
+  return (
+    <div className="grid gap-6 border border-border bg-surface p-6 sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center">
+      <div>
+        <p className="font-mono text-xs tracking-[0.18em] text-muted uppercase">{t("destinations")}</p>
+        {from && (
+          <p className="mt-3">
+            <span className="text-muted">{t("fromLabel")} </span>
+            <span className="font-display text-3xl font-extrabold text-brand-strong sm:text-4xl">
+              {formatVnd(from, locale)}
+            </span>{" "}
+            <span className="text-sm text-muted">{t("fromUnit")}</span>
+          </p>
+        )}
+        <p className="mt-4 flex max-w-2xl items-start gap-3">
+          <ShieldCheck aria-hidden className="mt-0.5 size-5 shrink-0 text-brand-strong" />
+          <span>{t("compensation")}</span>
+        </p>
+      </div>
+      <Link href="/bang-gia/yen-sao" className={buttonClass("primary", "lg", "w-full sm:w-auto")}>
+        {t("viewTable")} <ArrowRight aria-hidden className="size-4" />
+      </Link>
     </div>
   );
 }

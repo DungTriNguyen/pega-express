@@ -90,7 +90,7 @@
     "subtitle": "12 main routes – 200+ countries and territories – clear, published rates.",
     "colDestination": "Destination",
     "colCode": "Code",
-    "colPrice": "From",
+    "colPrice": "Promo rate",
     "colTransit": "Estimated transit",
     "colAction": "",
     "viewRoute": "View route",
@@ -544,6 +544,12 @@
     "error": {
       "title": "Something went wrong",
       "body": "We're having trouble. Please try again or call/Zalo us."
+    },
+    "birdNest": {
+      "title": "Bird’s nest shipping rates to the US, Canada, Australia & Europe – insured",
+      "h1": "Insured bird’s nest shipping rates",
+      "description": "Promo all-in rates for shipping edible bird’s nest from Ho Chi Minh City to the US, Canada, Australia and Europe, insured at 3,000,000 VND per 100 g if it fails customs or is lost.",
+      "breadcrumb": "Bird’s nest"
     }
   },
   "frozen": {
@@ -577,6 +583,10 @@
       "eu": "Europe"
     },
     "caption": "Insured bird’s nest shipping rates (VND, all-in)",
-    "conditions": "Conditions: pure bird’s nest with no chemical treatment, in sealed 100 g boxes, paid before shipping."
+    "conditions": "Conditions: pure bird’s nest with no chemical treatment, in sealed 100 g boxes, paid before shipping.",
+    "fromLabel": "Promo rate from",
+    "fromUnit": "/ 0.5 kg of bird’s nest, all-in",
+    "viewTable": "See bird’s nest rates",
+    "destinations": "USA · Canada · Australia · Europe"
   }
 }
