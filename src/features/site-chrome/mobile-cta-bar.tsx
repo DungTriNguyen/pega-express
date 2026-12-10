@@ -51,7 +51,7 @@ export function MobileCtaBar({
         <Phone aria-hidden className="size-5 text-orange-300" />
         {labels.call}
       </a>
-      <Link href="/bao-gia" className={cn(item, "bg-orange-400 text-charcoal-950")}>
+      <Link href="/bao-gia" className={cn(item, "bg-btn text-on-btn")}>
         <FileText aria-hidden className="size-5" />
         {labels.quote}
       </Link>

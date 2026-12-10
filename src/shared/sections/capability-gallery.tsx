@@ -30,7 +30,6 @@ export function CapabilityGallery({
                     ◉ {img.real === false ? labels.illustration : labels.real} · {String(i + 1).padStart(2, "0")}
                   </span> */}
                 </div>
-                <figcaption className="mt-3 text-sm text-charcoal-200">{img.alt}</figcaption>
               </figure>
             </li>
           ))}

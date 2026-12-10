@@ -95,6 +95,13 @@
     "priceNotice": "Rates are indicative. Please contact Pega Express for advice and an accurate quote for your goods.",
     "birdNestTitle": "Edible Bird’s Nest Air Freight Rates"
   },
+  "priceContact": {
+    "title": "Need an exact price for your parcel?",
+    "body": "Send us the weight, size and destination and Pega will reply with a quote during business hours.",
+    "zalo": "Message on Zalo",
+    "messenger": "Message on Messenger",
+    "newTab": "(opens in a new tab)"
+  },
   "services": {
     "eyebrow": "Services",
     "title": "One Point of Contact for All Your Shipping Needs",

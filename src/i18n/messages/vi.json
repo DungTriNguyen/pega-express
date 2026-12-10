@@ -95,6 +95,13 @@
     "priceNotice": "Bảng giá chỉ mang tính tham khảo. Quý khách vui lòng liên hệ Pega Express để được tư vấn và báo giá chính xác theo từng loại hàng hóa.",
     "birdNestTitle": "Cước Bay Yến Sào"
   },
+  "priceContact": {
+    "title": "Cần giá chính xác cho kiện hàng của bạn?",
+    "body": "Nhắn cân nặng, kích thước và nước đến, Pega báo giá trong giờ làm việc.",
+    "zalo": "Nhắn Zalo",
+    "messenger": "Nhắn Messenger",
+    "newTab": "(mở tab mới)"
+  },
   "services": {
     "eyebrow": "Dịch vụ",
     "title": "Một Đầu Mối – Trọn Vẹn Mọi Nhu Cầu Vận Chuyển",

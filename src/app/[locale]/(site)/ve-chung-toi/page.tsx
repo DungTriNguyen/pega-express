@@ -59,9 +59,6 @@ export default async function AboutPage({ params }: Props) {
               sizes="(min-width:1024px) 50vw, 100vw"
               className="aspect-[4/3] border border-border"
             />
-            <figcaption className="mt-2 font-mono text-xs text-muted">
-              ◉ {photo.real ? t("capability.realBadge") : t("capability.illustrationBadge")} — {photo.alt}
-            </figcaption>
           </figure>
         </div>
       </Section>
