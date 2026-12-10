@@ -7,8 +7,8 @@
         "en": "How is the shipping price calculated?"
       },
       "a": {
-        "vi": "Giá tính theo khối lượng tính cước — là số lớn hơn giữa cân nặng thực và khối lượng quy đổi (Dài × Rộng × Cao ÷ 5000), làm tròn lên mỗi 0,5 kg — nhân với đơn giá theo nước đến và mốc cân. Một số loại hàng như thực phẩm, mỹ phẩm, thuốc, chất lỏng có phụ phí.",
-        "en": "Price is based on chargeable weight — the greater of actual weight and volumetric weight (L × W × H ÷ 5000), rounded up to the next 0.5 kg — times the rate for the destination and weight tier. Some goods such as food, cosmetics, medicine and liquids carry a surcharge."
+        "vi": "Giá tính theo khối lượng tính cước — là số lớn hơn giữa cân nặng thực và khối lượng quy đổi (Dài × Rộng × Cao ÷ 4000, 5000 hoặc 6000 tùy nước), làm tròn lên mỗi 0,5 kg — nhân với đơn giá theo nước đến và mốc cân. Một số loại hàng như thực phẩm, mỹ phẩm, thuốc, chất lỏng có phụ phí.",
+        "en": "Price is based on chargeable weight — the greater of actual weight and volumetric weight (L × W × H ÷ 4000, 5000 or 6000 depending on the country), rounded up to the next 0.5 kg — times the rate for the destination and weight tier. Some goods such as food, cosmetics, medicine and liquids carry a surcharge."
       }
     },
     {

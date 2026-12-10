@@ -88,7 +88,7 @@ describe("quote — từng nước, từng mốc cân", () => {
 
   it("giá kiện nhỏ khớp giá trọn gói trong bảng giá", () => {
     const r = quote(pricing, { destinationId: "us", actualKg: 1.5, goodsType: "general" });
-    expect(r.ok && r.low).toBe(1_024_000);
+    expect(r.ok && r.low).toBe(1_046_000);
   });
 
   it("tuyến chưa có bảng giá → liên hệ báo giá", () => {

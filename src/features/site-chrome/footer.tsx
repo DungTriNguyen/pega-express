@@ -95,11 +95,11 @@ export async function Footer({
                 </Link>
               </li>
             ))}
-            <li>
+            {/* <li>
               <Link href="/tuyen" className={linkCls}>
                 {tn("destinations")}
               </Link>
-            </li>
+            </li> */}
             <li>
               <Link href="/bang-gia" className={linkCls}>
                 {tn("pricing")}

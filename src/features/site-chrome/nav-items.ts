@@ -5,7 +5,7 @@ export const NAV_ITEMS: {
   href: StaticPathname;
 }[] = [
   { key: "services", href: "/dich-vu" },
-  { key: "destinations", href: "/tuyen" },
+  // { key: "destinations", href: "/tuyen" },
   { key: "pricing", href: "/bang-gia" },
   { key: "tracking", href: "/tra-cuu" },
   { key: "about", href: "/ve-chung-toi" },

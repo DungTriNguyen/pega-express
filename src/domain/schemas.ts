@@ -73,6 +73,16 @@ export const pricingSchema = z.object({
       }),
     )
     .default([]),
+  /**
+   * Yến sào có bảo hiểm: giá trọn gói theo số kg yến. `columns` là mã vùng đến (us, ca, au, eu),
+   * mỗi dòng `prices` theo đúng thứ tự `columns`.
+   */
+  birdNest: z
+    .object({
+      columns: z.array(z.string()).min(1),
+      rows: z.array(z.object({ kg: z.number().positive(), prices: z.array(z.number().positive()) })).min(1),
+    })
+    .optional(),
   /** Hạn áp dụng giá ưu đãi (ISO date) */
   validUntil: z.string().optional(),
   demo: z.boolean(),

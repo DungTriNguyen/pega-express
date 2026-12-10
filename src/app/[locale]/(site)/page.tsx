@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowRight, Globe, MessageCircle, Package, Phone, Snowflake, Truck, Zap } from "lucide-react";
+import { ArrowRight, Globe, MessageCircle, Package, Phone, Send, Snowflake, Truck, Zap } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { getRepositories } from "@/data";
-import { messengerUrl, site, zaloUrl } from "@/shared/config/site";
+import { messengerUrl, site, whatsappUrl, zaloUrl } from "@/shared/config/site";
 import { Section, FaqList, JsonLd, buttonClass } from "@/shared/ui";
 import { Hero, TrustBar, ProcessSteps, CapabilityGallery, FinalCta } from "@/shared/sections";
 import { buildMetadata, faqSchema } from "@/shared/lib/seo";
+import { formatDate } from "@/shared/lib/utils";
 import { BirdNestRates, DeparturesBoard, FrozenRoutes, RouteMap } from "@/features/destinations";
 import { HeroCard } from "@/features/hero-card";
 import { QuoteCalculator } from "@/features/quote";
@@ -58,6 +59,8 @@ export default async function HomePage({ params }: Props) {
   const zalo = zaloUrl();
   const heroImage = images.find((i) => i.id === "banner-2") ?? images[0]!;
   const faqItems = faq.map((f) => ({ id: f.id, q: f.q[locale], a: f.a[locale] }));
+  const pricingMeta = await repos.pricing.meta();
+  const ratesUpdated = t("routes.updated", { date: formatDate(pricingMeta.updatedAt, locale) });
 
   return (
     <>
@@ -70,21 +73,51 @@ export default async function HomePage({ params }: Props) {
         image={heroImage}
         routeMap={<RouteMap destinations={destinations} className="h-[22rem] w-full sm:h-[28rem] lg:h-[34rem]" />}
         actions={
-          <>
-            <Link href="/bang-gia" className={buttonClass("primary", "lg")}>
+          <div className="flex flex-col gap-6">
+            <Link href="/bang-gia" className={buttonClass("primary", "lg", "w-full sm:w-auto sm:self-start")}>
               {t("hero.primaryCta")} <ArrowRight aria-hidden className="size-4" />
             </Link>
-            <TrackedAnchor
-              event="zalo_click"
-              data-location="hero"
-              href={zalo}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={buttonClass("outline-inverse", "lg")}
-            >
-              <MessageCircle aria-hidden className="size-4" /> {t("hero.secondaryCta")}
-            </TrackedAnchor>
-          </>
+            <div>
+              <p className="font-mono text-[0.7rem] tracking-[0.18em] text-charcoal-300 uppercase">
+                {t("hero.chatLabel")}
+              </p>
+              <div className="mt-2 grid grid-cols-3 gap-2 sm:max-w-md">
+                <TrackedAnchor
+                  event="zalo_click"
+                  data-location="hero"
+                  href={zalo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={t("hero.secondaryCta")}
+                  className={buttonClass("outline-inverse", "md", "w-full px-2 sm:px-4")}
+                >
+                  <MessageCircle aria-hidden className="hidden size-4 shrink-0 sm:inline" /> {t("hero.chatZalo")}
+                </TrackedAnchor>
+                <TrackedAnchor
+                  event="messenger_click"
+                  data-location="hero"
+                  href={messengerUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={t("hero.facebookCta")}
+                  className={buttonClass("outline-inverse", "md", "w-full px-2 sm:px-4")}
+                >
+                  <Send aria-hidden className="hidden size-4 shrink-0 sm:inline" /> {t("hero.chatFacebook")}
+                </TrackedAnchor>
+                <TrackedAnchor
+                  event="whatsapp_click"
+                  data-location="hero"
+                  href={whatsappUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={t("hero.whatsappCta")}
+                  className={buttonClass("outline-inverse", "md", "w-full px-2 sm:px-4")}
+                >
+                  <Phone aria-hidden className="hidden size-4 shrink-0 sm:inline" /> {t("hero.chatWhatsapp")}
+                </TrackedAnchor>
+              </div>
+            </div>
+          </div>
         }
         card={<HeroCard destinations={quoteDestinations} pricing={pricing} zaloUrl={zalo} />}
       />
@@ -105,6 +138,7 @@ export default async function HomePage({ params }: Props) {
         eyebrow={t("routes.eyebrow")}
         title={t("routes.title")}
         subtitle={t("routes.subtitle")}
+        note={ratesUpdated}
         actions={
           <Link href="/tuyen" className={buttonClass("secondary", "md")}>
             {t("routes.allRoutes")} <ArrowRight aria-hidden className="size-4" />
@@ -122,6 +156,7 @@ export default async function HomePage({ params }: Props) {
         eyebrow={t("frozen.eyebrow")}
         title={t("frozen.title")}
         subtitle={t("frozen.subtitle")}
+        note={ratesUpdated}
         actions={
           <Link href="/bao-gia" className={buttonClass("secondary", "md")}>
             {t("frozen.cta")} <ArrowRight aria-hidden className="size-4" />
@@ -130,11 +165,24 @@ export default async function HomePage({ params }: Props) {
       >
         <FrozenRoutes pricing={pricing} destinations={destinations} locale={locale} />
         <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
-        <BirdNestRates />
+        <PriceContact zaloUrl={zalo} messengerUrl={messengerUrl()} location="home_frozen" />
+      </Section>
+
+      <Section
+        id="yen-sao"
+        eyebrow={t("birdNest.eyebrow")}
+        title={t("birdNest.title")}
+        subtitle={t("birdNest.subtitle")}
+        note={ratesUpdated}
+      >
+        <BirdNestRates pricing={pricing} locale={locale} />
+        <p className="mt-2 text-sm text-muted">{t("routes.priceNotice")}</p>
+        <PriceContact zaloUrl={zalo} messengerUrl={messengerUrl()} location="home_bird_nest" />
       </Section>
 
       <Section
         id="dich-vu"
+        tone="alt"
         eyebrow={t("services.eyebrow")}
         title={t("services.title")}
         subtitle={t("services.subtitle")}

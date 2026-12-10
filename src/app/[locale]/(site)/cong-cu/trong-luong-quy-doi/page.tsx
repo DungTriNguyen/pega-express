@@ -5,6 +5,9 @@ import { getRepositories } from "@/data";
 import { PageHeader, Section } from "@/shared/ui";
 import { buildMetadata } from "@/shared/lib/seo";
 import { VolumetricCalculator } from "@/features/quote";
+import { VOLUMETRIC_DIVISORS } from "@/domain/volumetric";
+import { messengerUrl, whatsappUrl, zaloUrl } from "@/shared/config/site";
+import { PriceContact } from "@/features/price-contact";
 import { PageCrumbs } from "../../_lib/crumbs";
 
 type Props = { params: Promise<{ locale: AppLocale }> };
@@ -28,7 +31,7 @@ export default async function VolumetricPage({ params }: Props) {
   return (
     <>
       <PageHeader
-        eyebrow={`D × R × C ÷ ${pricing.volumetricDivisor}`}
+        eyebrow={`D × R × C ÷ ${VOLUMETRIC_DIVISORS.join(" / ")}`}
         title={t("pages.volumetric.h1")}
         lead={t("pages.volumetric.explain")}
         breadcrumbs={
@@ -41,8 +44,18 @@ export default async function VolumetricPage({ params }: Props) {
       />
       <Section>
         <div className="max-w-3xl border border-border bg-surface p-6 sm:p-8">
-          <VolumetricCalculator divisor={pricing.volumetricDivisor} />
+          <VolumetricCalculator divisor={pricing.volumetricDivisor} divisors={VOLUMETRIC_DIVISORS} />
         </div>
+        <p className="mt-4 max-w-3xl text-sm text-muted">{t("pages.volumetric.divisorNote")}</p>
+        <PriceContact
+          zaloUrl={zaloUrl()}
+          messengerUrl={messengerUrl()}
+          whatsappUrl={whatsappUrl()}
+          title={t("pages.volumetric.contactTitle")}
+          body={t("pages.volumetric.contactBody")}
+          location="volumetric"
+          className="max-w-3xl"
+        />
       </Section>
     </>
   );

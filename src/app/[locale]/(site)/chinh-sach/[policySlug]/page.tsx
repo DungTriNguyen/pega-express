@@ -3,7 +3,9 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { getRepositories } from "@/data";
-import { DemoNotice, PageHeader, Section } from "@/shared/ui";
+import { PageHeader, Section } from "@/shared/ui";
+import { messengerUrl, whatsappUrl, zaloUrl } from "@/shared/config/site";
+import { PriceContact } from "@/features/price-contact";
 import { buildMetadata } from "@/shared/lib/seo";
 import { PageCrumbs } from "../../_lib/crumbs";
 
@@ -63,17 +65,28 @@ export default async function PolicyPage({ params }: Props) {
       />
       <Section>
         <article className="max-w-3xl">
-          {p.demo && <DemoNotice className="mb-8">{t("pages.policy.draft")}</DemoNotice>}
-          {p.sections.map((s) => (
-            <section key={s.heading.en} className="mb-10">
-              <h2 className="font-display text-display-md font-bold uppercase">{s.heading[locale]}</h2>
-              {s.body.map((b) => (
-                <p key={b.en} className="mt-3 text-lg">
-                  {b[locale]}
-                </p>
-              ))}
-            </section>
-          ))}
+          {/* Bản nháp chưa duyệt: không hiện nội dung nháp, chỉ mời khách liên hệ */}
+          {p.demo && <p className="text-lg">{t("pages.policy.pending")}</p>}
+          {!p.demo &&
+            p.sections.map((s) => (
+              <section key={s.heading.en} className="mb-10">
+                <h2 className="font-display text-display-md font-bold uppercase">{s.heading[locale]}</h2>
+                {s.body.map((b) => (
+                  <p key={b.en} className="mt-3 text-lg">
+                    {b[locale]}
+                  </p>
+                ))}
+              </section>
+            ))}
+          <PriceContact
+            zaloUrl={zaloUrl()}
+            messengerUrl={messengerUrl()}
+            whatsappUrl={whatsappUrl()}
+            title={t("pages.policy.contactTitle")}
+            body={t("pages.policy.contactBody")}
+            location="policy"
+            className="mt-10"
+          />
         </article>
       </Section>
     </>

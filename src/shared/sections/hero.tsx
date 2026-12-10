@@ -71,8 +71,8 @@ export function Hero({
         <div>
           <Eyebrow inverse>{eyebrow}</Eyebrow>
           <h1 className="mt-4 font-display text-display-xl font-extrabold text-balance uppercase">{title}</h1>
-          <p className="mt-6 max-w-xl text-lg text-charcoal-200">{subtitle}</p>
-          <div className="mt-8 flex flex-wrap gap-3">{actions}</div>
+          <p className="mt-6 max-w-xl text-lg whitespace-pre-line text-charcoal-200">{subtitle}</p>
+          <div className="mt-8">{actions}</div>
           <p className="mt-10 hidden font-mono text-[0.7rem] tracking-[0.18em] text-charcoal-300 uppercase lg:block">
             {/* ◉ {caption} */}
           </p>

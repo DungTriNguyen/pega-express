@@ -49,12 +49,18 @@
     "short": "EN"
   },
   "hero": {
-    "eyebrow": "SGN · Kho hàng khu sân bay Tân Sơn Nhất",
+    "eyebrow": "Pega Express – Am hiểu địa phương, kết nối toàn cầu",
     "title": "Gửi Hàng Quốc Tế Từ TP.HCM – Nhanh Chóng, An Toàn, Tiết Kiệm",
-    "subtitle": "Chuyên tuyến Mỹ, Úc, Canada, Châu Âu, Anh Quốc, Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc và nhiều quốc gia khác. Hỗ trợ lấy hàng tận nơi, đóng gói chuyên nghiệp, theo dõi hành trình minh bạch từ Việt Nam đến tay người nhận.",
+    "subtitle": "Chuyên tuyến Mỹ, Úc, Canada, Châu Âu, Anh Quốc, Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc và nhiều quốc gia khác.\nHỗ trợ lấy hàng tận nơi, đóng gói chuyên nghiệp, theo dõi hành trình minh bạch từ Việt Nam đến tay người nhận.",
     "primaryCta": "Xem giá ngay",
     "secondaryCta": "Chat Zalo",
-    "photoCaption": "Ảnh thật: hàng của Pega Express tại nhà ga hàng hóa sân bay"
+    "photoCaption": "Ảnh thật: hàng của Pega Express tại nhà ga hàng hóa sân bay",
+    "facebookCta": "Chat Facebook",
+    "whatsappCta": "Chat WhatsApp",
+    "chatLabel": "Nhắn tin tư vấn:",
+    "chatZalo": "Zalo",
+    "chatFacebook": "Facebook",
+    "chatWhatsapp": "WhatsApp"
   },
   "heroCard": {
     "tabQuote": "Báo giá",
@@ -79,7 +85,7 @@
     "pickup": "Lấy hàng tận nơi"
   },
   "routes": {
-    "eyebrow": "Bảng Giá Cước",
+    "eyebrow": "Cước bay hàng thường",
     "title": "Bảng Giá Cước Bay",
     "subtitle": "12 tuyến chính – 200+ quốc gia và vùng lãnh thổ – giá cước công khai, minh bạch.",
     "colDestination": "Điểm đến",
@@ -93,14 +99,16 @@
     "originName": "TP.HCM",
     "contact": "Liên hệ",
     "priceNotice": "Bảng giá chỉ mang tính tham khảo. Quý khách vui lòng liên hệ Pega Express để được tư vấn và báo giá chính xác theo từng loại hàng hóa.",
-    "birdNestTitle": "Cước Bay Yến Sào"
+    "birdNestTitle": "Cước bay yến sào",
+    "updated": "Cập nhật bảng giá ngày {date}"
   },
   "priceContact": {
     "title": "Cần giá chính xác cho kiện hàng của bạn?",
-    "body": "Nhắn cân nặng, kích thước và nước đến, Pega báo giá trong giờ làm việc.",
+    "body": "Nhắn cân nặng, kích thước và nước đến, Pega báo giá sớm nhất.",
     "zalo": "Nhắn Zalo",
     "messenger": "Nhắn Messenger",
-    "newTab": "(mở tab mới)"
+    "newTab": "(mở tab mới)",
+    "whatsapp": "Nhắn WhatsApp"
   },
   "services": {
     "eyebrow": "Dịch vụ",
@@ -132,7 +140,7 @@
   "capability": {
     "eyebrow": "Năng lực vận chuyển",
     "title": "Đội Ngũ Chuyên Nghiệp – Quy Trình Bài Bản – Kết Nối Toàn Cầu",
-    "subtitle": "Pega Express chú trọng đầu tư đội ngũ nhân sự, kho tiếp nhận và quy trình xử lý hàng hóa, kết hợp mạng lưới vận chuyển đường hàng không và đường bộ, đáp ứng nhu cầu gửi hàng trong nước và quốc tế.",
+    "subtitle": "Pega Express chú trọng đầu tư đội ngũ nhân sự, kho tiếp nhận và quy trình xử lý hàng hóa, kết hợp mạng lưới vận chuyển đường hàng không, đường biển và đường bộ, đáp ứng nhu cầu gửi hàng trong nước và quốc tế.",
     "realBadge": "Ảnh thật",
     "prev": "Ảnh trước",
     "next": "Ảnh tiếp theo",
@@ -144,23 +152,23 @@
     "items": {
       "speed": {
         "title": "Tốc độ",
-        "body": "Kho tiếp nhận hàng tại khu vực sân bay Tân Sơn Nhất, hỗ trợ tập kết và xử lý hàng hóa nhanh chóng trước mỗi chuyến bay."
+        "body": "Tận dụng lợi thế vị trí kho tiếp nhận tại khu vực sân bay Tân Sơn Nhất, tối ưu khâu tập kết và xử lý hàng hóa trước mỗi chuyến bay. Không ngừng cải tiến quy trình để rút ngắn thời gian vận chuyển và nâng cao hiệu quả giao nhận."
       },
       "trust": {
         "title": "Tin cậy",
-        "body": "Thông tin doanh nghiệp rõ ràng, mã số thuế công khai, giá cước tham khảo minh bạch trước khi gửi."
+        "body": "Lấy uy tín làm nền tảng phát triển. Pega chú trọng tính pháp lý rõ ràng, thông tin doanh nghiệp minh bạch, giá cước tham khảo công khai và trách nhiệm trong từng khâu vận chuyển."
       },
       "connect": {
         "title": "Kết nối",
-        "body": "12 tuyến vận chuyển quốc tế trọng điểm, kết hợp dịch vụ hàng đông lạnh và chuyển phát hỏa tốc nội địa."
+        "body": "Không ngừng mở rộng mạng lưới vận chuyển quốc tế, phát triển các tuyến hàng đông lạnh và chuyển phát hỏa tốc nội địa, mang đến giải pháp giao nhận đa dạng thông qua một đầu mối kết nối."
       },
       "breakthrough": {
-        "title": "Minh Bạch",
-        "body": "Tra cứu giá cước nhanh chóng, theo dõi hành trình từng kiện hàng và chủ động cập nhật thông tin vận chuyển."
+        "title": "Minh bạch",
+        "body": "Công khai thông tin giá cước tham khảo, minh bạch trong cân đo và cách tính trọng lượng. Hỗ trợ tra cứu hành trình từng kiện hàng, giúp khách hàng chủ động theo dõi và cập nhật thông tin vận chuyển."
       },
       "together": {
         "title": "Đồng hành",
-        "body": "Tư vấn chi tiết về hàng hóa được phép gửi, quy định nhập khẩu và điều kiện vận chuyển theo từng quốc gia."
+        "body": "Luôn lắng nghe và thấu hiểu nhu cầu khách hàng. Tư vấn cụ thể về hàng hóa được phép gửi, quy định nhập khẩu và điều kiện vận chuyển theo từng quốc gia, đồng hành từ lúc tiếp nhận đến khi hoàn tất hành trình."
       }
     }
   },
@@ -297,7 +305,7 @@
     "secondary": "Gọi {phone}"
   },
   "footer": {
-    "about": "Pega Express là công ty chuyển phát và gửi hàng quốc tế tại TP.HCM, chuyên tuyến Mỹ, Canada, Úc, Anh, Pháp, Đức, Nhật, Hàn, Đài Loan, Trung Quốc, Malaysia, Singapore, tuyến đông lạnh và hỏa tốc nội địa.",
+    "about": "Pega Express – Am hiểu địa phương, kết nối toàn cầu. Đơn vị vận chuyển và chuyển phát quốc tế tại TP.HCM, gửi hàng đến hơn 200 quốc gia và vùng lãnh thổ với 12 tuyến trọng điểm; chuyên hàng thông thường, hàng đông lạnh, hàng khó, hàng đặc thù, yến sào và hỏa tốc nội địa.",
     "operating": "Văn phòng & quầy nhận hàng",
     "registered": "Trụ sở đăng ký",
     "taxId": "MST",
@@ -430,11 +438,15 @@
     "volumetric": {
       "title": "Công cụ tính trọng lượng quy đổi",
       "h1": "Tính khối lượng quy đổi",
-      "description": "Tính khối lượng quy đổi (D×R×C/5000) và khối lượng tính cước cho hàng gửi quốc tế.",
+      "description": "Tính khối lượng quy đổi (D×R×C chia hệ số 4000, 5000 hoặc 6000 tùy nước) và khối lượng tính cước cho hàng gửi quốc tế.",
       "explain": "Hãng hàng không tính cước theo số lớn hơn giữa cân nặng thực và khối lượng quy đổi. Thùng to nhưng nhẹ sẽ bị tính theo thể tích.",
       "actual": "Cân nặng thực (kg)",
       "result": "Khối lượng tính cước: {kg} kg",
-      "resultVol": "Khối lượng quy đổi: {kg} kg"
+      "resultVol": "Khối lượng quy đổi: {kg} kg",
+      "divisor": "Hệ số quy đổi",
+      "divisorNote": "Hệ số quy đổi tùy nước quy định, sẽ là 4000, 5000 hoặc 6000. Liên hệ Pega để được tư vấn hệ số cho tuyến của bạn.",
+      "contactTitle": "Cần tư vấn hệ số quy đổi?",
+      "contactBody": "Nhắn kích thước, cân nặng và nước đến, Pega báo cân tính cước và giá sớm nhất."
     },
     "process": {
       "title": "Quy trình gửi hàng quốc tế",
@@ -443,19 +455,12 @@
     },
     "about": {
       "title": "Về Pega Express — Công ty chuyển phát tại TP.HCM",
-      "h1": "Về Pega Express",
+      "h1": "Pega Express – Am hiểu địa phương, kết nối toàn cầu",
       "description": "Sứ mệnh của Pega Express và cách đội ngũ tại TP.HCM hỗ trợ khách hàng từ lúc chuẩn bị kiện hàng đến khi giao cho người nhận.",
-      "lead": "Từ TP.HCM, Pega Express giúp các gia đình gửi quà cho người thân và giúp doanh nghiệp chuyển hàng mẫu đến đối tác. Mỗi chuyến hàng bắt đầu bằng việc hiểu người gửi cần chuyển gì, đi đâu và khi nào người nhận cần hàng.",
-      "mission": "Sứ mệnh",
-      "missionText": "Chúng tôi muốn người gửi hiểu rõ hành trình của kiện hàng và yên tâm khi giao hàng cho Pega. Trước khi bạn quyết định gửi, đội ngũ sẽ giải thích mặt hàng nào được nhận, cách tính cước và thời gian giao dự kiến.",
-      "vision": "Tầm nhìn",
-      "visionText": "Chúng tôi hướng tới việc trở thành đơn vị chuyển phát mà khách hàng có thể tin cậy cho cả những lần gửi đầu tiên và những chuyến hàng thường xuyên.",
-      "story": "Câu chuyện thương hiệu",
-      "storyText": "Pegasus — thiên mã có cánh — tượng trưng cho khát vọng vượt giới hạn khoảng cách và thời gian. Vòng cung cam trên logo là đường bay đưa hàng của bạn đi khắp thế giới.",
-      "values": "Giá trị cốt lõi",
-      "approach": "Từ khâu tiếp nhận đến lúc kiện hàng được giao, mỗi bước đều có thông tin để người gửi chủ động theo dõi. Nếu lịch trình thay đổi, bạn có thể dùng mã vận đơn để kiểm tra trạng thái hoặc nhờ Pega hỗ trợ.",
-      "support": "Đồng hành cùng người gửi",
-      "supportText": "Bạn có thể hẹn lấy hàng tận nơi hoặc mang kiện đến quầy. Sau khi hàng được gửi đi, bạn có mã vận đơn để theo dõi và có thể liên hệ đội ngũ Pega khi cần hỏi về một chặng giao hàng.",
+      "lead": "Local Expertise – Global Connections.",
+      "mission": "Sứ mệnh | Our mission",
+      "vision": "Tầm nhìn | Our vision",
+      "values": "Giá trị cốt lõi | Core values",
       "shippingTitle": "Pega hỗ trợ những chuyến hàng nào?",
       "shippingIntro": "Quà gửi người thân, hàng mẫu cho đối tác và thực phẩm đông lạnh có yêu cầu khác nhau về đóng gói, thời gian và điều kiện tiếp nhận.",
       "exploreServices": "Xem các dịch vụ",
@@ -489,7 +494,28 @@
           "body": "Cân kiện và đo chiều dài, rộng, cao của thùng đã đóng. Kích thước giúp ước tính cước khi kiện nhẹ nhưng chiếm nhiều chỗ."
         }
       },
-      "viewProcess": "Xem quy trình gửi hàng"
+      "viewProcess": "Xem quy trình gửi hàng",
+      "eyebrow": "Về chúng tôi | About us",
+      "introTitle": "Kết nối hàng hóa – Trao gửi niềm tin",
+      "intro": [
+        "Pega Express là đơn vị vận chuyển và chuyển phát quốc tế tại TP.HCM, cung cấp các giải pháp logistics linh hoạt, đáp ứng nhu cầu giao nhận của khách hàng cá nhân và doanh nghiệp.",
+        "Với mạng lưới kết nối hơn 200 quốc gia và vùng lãnh thổ, cùng 12 tuyến vận chuyển quốc tế trọng điểm gồm Mỹ, Canada, Úc, Anh, Pháp, Đức, Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc, Malaysia và Singapore, Pega mang đến nhiều lựa chọn vận chuyển bằng đường hàng không, đường biển và đường bộ.",
+        "Không chỉ tập trung vào các mặt hàng thông thường, Pega Express còn phát triển các dịch vụ vận chuyển chuyên biệt dành cho hàng đông lạnh, hàng khó, hàng đặc thù và đặc sản Việt Nam như yến sào. Bên cạnh đó, dịch vụ chuyển phát hỏa tốc nội địa bằng đường hàng không kết nối Hà Nội, Hải Phòng, Đà Nẵng, TP.HCM và Cần Thơ, đáp ứng nhu cầu giao nhận nhanh chóng trên toàn quốc.",
+        "Chúng tôi hiểu rằng, phía sau mỗi kiện hàng không chỉ là một món hàng, mà còn là tình cảm gửi trao, cơ hội kinh doanh và sự tin tưởng của khách hàng. Vì vậy, Pega luôn chú trọng từng khâu từ tư vấn, tiếp nhận, cân đo, đóng gói đến vận chuyển và giao nhận, hướng đến trải nghiệm minh bạch, an toàn và thuận tiện."
+      ],
+      "missionLead": "Kết nối những khoảng cách – Trao gửi niềm tin.",
+      "missionBody": [
+        "Pega Express mang sứ mệnh cung cấp các giải pháp vận chuyển thuận tiện, an toàn và tối ưu chi phí, giúp hàng hóa lưu thông dễ dàng giữa Việt Nam và thế giới.",
+        "Chúng tôi không ngừng mở rộng mạng lưới, nâng cao chất lượng dịch vụ và ứng dụng công nghệ vào hoạt động vận hành. Đồng thời, luôn đặt sự hài lòng và lợi ích của khách hàng làm trọng tâm trong mỗi hành trình phát triển."
+      ],
+      "visionBody": [
+        "Trở thành thương hiệu logistics và chuyển phát uy tín, được khách hàng tin tưởng lựa chọn tại Việt Nam, từng bước mở rộng năng lực kết nối và vận chuyển hàng hóa trên thị trường quốc tế.",
+        "Pega Express hướng đến xây dựng hệ sinh thái vận chuyển linh hoạt, minh bạch và chuyên nghiệp, đáp ứng đa dạng nhu cầu giao nhận trong nước và quốc tế."
+      ],
+      "valuesTitle": "5 giá trị – Một cam kết đồng hành",
+      "closingTitle": "Pega Express – Am hiểu địa phương, kết nối toàn cầu.",
+      "closingTagline": "Local Expertise – Global Connections.",
+      "closingBody": "Không ngừng hoàn thiện hôm nay, vững bước kết nối ngày mai."
     },
     "contact": {
       "title": "Liên hệ Pega Express",
@@ -500,7 +526,10 @@
     },
     "policy": {
       "title": "{title}",
-      "draft": "Bản nháp — nội dung đang chờ Pega Express xác nhận."
+      "draft": "Bản nháp — nội dung đang chờ Pega Express xác nhận.",
+      "pending": "Nội dung chi tiết của chính sách đang được cập nhật. Vui lòng liên hệ Pega Express để được tư vấn cụ thể cho kiện hàng của bạn.",
+      "contactTitle": "Cần tư vấn về chính sách?",
+      "contactBody": "Nhắn Pega qua Zalo, Messenger hoặc WhatsApp, đội ngũ sẽ phản hồi sớm nhất."
     },
     "thanks": {
       "title": "Cảm ơn bạn",
@@ -518,7 +547,7 @@
     }
   },
   "frozen": {
-    "eyebrow": "Tuyến đông lạnh",
+    "eyebrow": "Cước bay hàng đông lạnh",
     "title": "Gửi hàng đông lạnh đi Mỹ, Úc, Đức, Hàn Quốc, Đài Loan",
     "subtitle": "Gửi hàng đông lạnh đi Mỹ, Úc, Đức, Hàn Quốc và Đài Loan.",
     "freeTitle": "Miễn phí đóng gói đông lạnh",
@@ -534,5 +563,20 @@
     "contact": "Liên hệ báo giá",
     "cta": "Báo giá hàng đông lạnh"
   },
-  "partners": "Đối Tác"
+  "partners": "Đối Tác",
+  "birdNest": {
+    "eyebrow": "Cước bay yến sào",
+    "title": "Gửi yến sào đi Mỹ, Canada, Úc, Châu Âu – có bảo hiểm đền bù",
+    "subtitle": "Giá trọn gói theo số kg yến thực gửi, không tính theo cân thùng.",
+    "compensation": "Đền bù: hàng không thông quan được, thất lạc hoặc mất thì đền 3.000.000đ/100g yến (30 triệu/kg). Không đền thêm giá trị vượt mức này.",
+    "colKg": "Yến (kg)",
+    "cols": {
+      "us": "Mỹ",
+      "ca": "Canada",
+      "au": "Úc",
+      "eu": "Châu Âu"
+    },
+    "caption": "Bảng giá gửi yến sào có bảo hiểm (VND, giá trọn gói)",
+    "conditions": "Điều kiện: yến nguyên chất, không tẩm hóa chất, đóng nguyên hộp 100g, thanh toán trước khi gửi."
+  }
 }
