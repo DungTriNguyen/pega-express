@@ -4,9 +4,16 @@ import { ArrowRight, Globe, Package, Snowflake } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { PageHeader, ResponsiveImage, Section, WingDivider, buttonClass } from "@/shared/ui";
+import { cn } from "@/shared/lib/utils";
 import { buildMetadata } from "@/shared/lib/seo";
 import { PageCrumbs } from "../_lib/crumbs";
 import { loadImages } from "../_lib/page-data";
+
+/**
+ * Hệ màu chữ của trang: tiêu đề = màu chữ chính, đoạn văn = MỘT màu xám duy nhất
+ * (tối: charcoal-200, trùng với đoạn văn ở các khối nền than), cam chỉ dùng cho eyebrow và icon.
+ */
+const BODY = "text-muted dark:text-charcoal-200";
 
 type Props = { params: Promise<{ locale: AppLocale }> };
 
@@ -55,7 +62,7 @@ export default async function AboutPage({ params }: Props) {
           <div>
             <h2 className="font-display text-display-md font-bold uppercase">{t("pages.about.introTitle")}</h2>
             {intro.map((p, i) => (
-              <p key={i} className={i === 0 ? "mt-5 max-w-prose text-lg" : "mt-4 max-w-prose text-muted"}>
+              <p key={i} className={cn(i === 0 ? "mt-5" : "mt-4", "max-w-prose", BODY)}>
                 {p}
               </p>
             ))}
@@ -73,9 +80,9 @@ export default async function AboutPage({ params }: Props) {
         <div className="grid gap-12 md:grid-cols-2">
           <div>
             <h2 className="font-display text-display-md font-bold uppercase">{t("pages.about.mission")}</h2>
-            <p className="mt-4 font-sub text-xl font-semibold text-brand-strong">{t("pages.about.missionLead")}</p>
+            <p className="mt-4 font-sub text-xl font-semibold text-balance">{t("pages.about.missionLead")}</p>
             {missionBody.map((p, i) => (
-              <p key={i} className="mt-4 max-w-prose text-muted">
+              <p key={i} className={cn("mt-4 max-w-prose", BODY)}>
                 {p}
               </p>
             ))}
@@ -83,7 +90,7 @@ export default async function AboutPage({ params }: Props) {
           <div>
             <h2 className="font-display text-display-md font-bold uppercase">{t("pages.about.vision")}</h2>
             {visionBody.map((p, i) => (
-              <p key={i} className={i === 0 ? "mt-4 max-w-prose text-lg" : "mt-4 max-w-prose text-muted"}>
+              <p key={i} className={cn("mt-4 max-w-prose", BODY)}>
                 {p}
               </p>
             ))}
@@ -97,7 +104,7 @@ export default async function AboutPage({ params }: Props) {
         <ol className="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-5">
           {(["speed", "trust", "connect", "breakthrough", "together"] as const).map((k, i) => (
             <li key={k} className="border-charcoal-600 border-t pt-4">
-              <span className="font-mono text-xs text-orange-300">0{i + 1}</span>
+              <span className="font-mono text-xs text-charcoal-300">0{i + 1}</span>
               <h3 className="mt-1 font-display text-xl font-bold uppercase">{t(`why.items.${k}.title`)}</h3>
               <p className="mt-2 text-sm text-charcoal-200">{t(`why.items.${k}.body`)}</p>
             </li>
@@ -122,7 +129,7 @@ export default async function AboutPage({ params }: Props) {
               <h3 className="mt-5 font-display text-2xl font-bold uppercase">
                 {t(`pages.about.scenarios.${key}.title`)}
               </h3>
-              <p className="mt-3 text-muted">{t(`pages.about.scenarios.${key}.body`)}</p>
+              <p className={cn("mt-3", BODY)}>{t(`pages.about.scenarios.${key}.body`)}</p>
             </li>
           ))}
         </ul>
@@ -132,7 +139,7 @@ export default async function AboutPage({ params }: Props) {
           {(["destination", "contents", "measurements"] as const).map((key) => (
             <li key={key} className="border-t border-border-strong pt-5">
               <h3 className="font-display text-2xl font-bold uppercase">{t(`pages.about.preparation.${key}.title`)}</h3>
-              <p className="mt-2 text-muted">{t(`pages.about.preparation.${key}.body`)}</p>
+              <p className={cn("mt-2", BODY)}>{t(`pages.about.preparation.${key}.body`)}</p>
             </li>
           ))}
         </ul>
@@ -150,7 +157,7 @@ export default async function AboutPage({ params }: Props) {
           <p className="font-display text-display-md font-bold text-balance uppercase">
             {t("pages.about.closingTitle")}
           </p>
-          <p className="mt-3 font-mono text-sm tracking-[0.18em] text-orange-300 uppercase">
+          <p className="mt-3 font-mono text-sm tracking-[0.18em] text-charcoal-300 uppercase">
             {t("pages.about.closingTagline")}
           </p>
           <p className="mt-4 text-lg text-charcoal-200">{t("pages.about.closingBody")}</p>

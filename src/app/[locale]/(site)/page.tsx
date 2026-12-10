@@ -10,7 +10,7 @@ import { Section, FaqList, JsonLd, buttonClass } from "@/shared/ui";
 import { Hero, TrustBar, ProcessSteps, CapabilityGallery, FinalCta } from "@/shared/sections";
 import { buildMetadata, faqSchema } from "@/shared/lib/seo";
 import { formatDate } from "@/shared/lib/utils";
-import { BirdNestRates, DeparturesBoard, FrozenRoutes, RouteMap } from "@/features/destinations";
+import { BirdNestSummary, DeparturesBoard, FrozenRoutes, RouteMap } from "@/features/destinations";
 import { HeroCard } from "@/features/hero-card";
 import { QuoteCalculator } from "@/features/quote";
 import { TrackingForm } from "@/features/tracking";
@@ -175,9 +175,7 @@ export default async function HomePage({ params }: Props) {
         subtitle={t("birdNest.subtitle")}
         note={ratesUpdated}
       >
-        <BirdNestRates pricing={pricing} locale={locale} />
-        <p className="mt-2 text-sm text-muted">{t("routes.priceNotice")}</p>
-        <PriceContact zaloUrl={zalo} messengerUrl={messengerUrl()} location="home_bird_nest" />
+        <BirdNestSummary pricing={pricing} locale={locale} />
       </Section>
 
       <Section

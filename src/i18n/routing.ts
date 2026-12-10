@@ -16,6 +16,7 @@ export const routing = defineRouting({
     "/tuyen": { vi: "/tuyen", en: "/destinations" },
     "/[routeSlug]": "/[routeSlug]",
     "/bang-gia": { vi: "/bang-gia", en: "/pricing" },
+    "/bang-gia/yen-sao": { vi: "/bang-gia/yen-sao", en: "/pricing/birds-nest" },
     "/bao-gia": { vi: "/bao-gia", en: "/quote" },
     "/tra-cuu": { vi: "/tra-cuu", en: "/tracking" },
     "/hang-cam-gui": { vi: "/hang-cam-gui", en: "/prohibited-items" },
