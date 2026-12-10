@@ -5,10 +5,12 @@ import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { getRepositories } from "@/data";
 import { goodsTypes } from "@/domain/schemas";
-import { DemoNotice, PageHeader, Section, buttonClass } from "@/shared/ui";
+import { PageHeader, Section, buttonClass } from "@/shared/ui";
+import { messengerUrl, zaloUrl } from "@/shared/config/site";
 import { buildMetadata } from "@/shared/lib/seo";
 import { formatDate, formatVnd } from "@/shared/lib/utils";
 import { BirdNestRates, FrozenRoutes } from "@/features/destinations";
+import { PriceContact } from "@/features/price-contact";
 import { PageCrumbs } from "../_lib/crumbs";
 import { loadQuoteData } from "../_lib/page-data";
 
@@ -47,7 +49,6 @@ export default async function PricingPage({ params }: Props) {
         }
       />
       <Section title={t("routes.title")}>
-        {pricing.demo && <DemoNotice className="mb-6">{t("common.demoBadge")}</DemoNotice>}
         {pricing.validUntil && (
           <p className="mb-4 font-mono text-sm text-muted">
             {t("pages.pricing.validUntil", { date: formatDate(pricing.validUntil, locale) })}
@@ -104,6 +105,7 @@ export default async function PricingPage({ params }: Props) {
         </div>
 
         <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
+        <PriceContact zaloUrl={zaloUrl()} messengerUrl={messengerUrl()} location="pricing_table" />
         <h2 id="dong-lanh" className="mt-14 font-display text-display-md font-bold uppercase">
           {t("frozen.title")}
         </h2>

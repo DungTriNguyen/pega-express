@@ -5,8 +5,8 @@
       "file": "company.webp",
       "real": false,
       "alt": {
-        "vi": "Hình minh họa: đội ngũ Pega Express trước văn phòng 431 Tân Sơn",
-        "en": "Illustration: the Pega Express team in front of the 431 Tan Son office"
+        "vi": "Đội ngũ Pega Express trước văn phòng 431 Tân Sơn",
+        "en": "The Pega Express team in front of the 431 Tan Son office"
       }
     },
 
@@ -15,8 +15,8 @@
       "file": "ware-house.webp",
       "real": false,
       "alt": {
-        "vi": "Hình minh họa: nhân viên Pega Express kiểm đếm thùng hàng trong kho",
-        "en": "Illustration: Pega Express staff checking parcels in the warehouse"
+        "vi": "Nhân viên Pega Express kiểm đếm thùng hàng trong kho",
+        "en": "Pega Express staff checking parcels in the warehouse"
       }
     },
     {
@@ -24,8 +24,8 @@
       "file": "men-truck.webp",
       "real": false,
       "alt": {
-        "vi": "Hình minh họa: nhân viên mang thùng hàng ra xe van Pega Express",
-        "en": "Illustration: a staff member carrying a parcel to a Pega Express van"
+        "vi": "Nhân viên mang thùng hàng ra xe van Pega Express",
+        "en": "A staff member carrying a parcel to a Pega Express van"
       }
     },
     {
@@ -33,8 +33,8 @@
       "file": "banner.webp",
       "real": false,
       "alt": {
-        "vi": "Hình minh họa: xe van Pega Express trong kho hàng hóa, xung quanh là các thùng hàng đã đóng gói",
-        "en": "Illustration: a Pega Express van inside a cargo warehouse surrounded by packed parcels"
+        "vi": "Xe van Pega Express trong kho hàng hóa, xung quanh là các thùng hàng đã đóng gói",
+        "en": "A Pega Express van inside a cargo warehouse surrounded by packed parcels"
       }
     },
     {
@@ -42,8 +42,8 @@
       "file": "sea.webp",
       "real": false,
       "alt": {
-        "vi": "Hình minh họa: tàu container mang logo Pega Express trên biển",
-        "en": "Illustration: a container ship with the Pega Express logo at sea"
+        "vi": "Tàu container mang logo Pega Express trên biển",
+        "en": "A container ship with the Pega Express logo at sea"
       }
     },
     {
@@ -51,8 +51,8 @@
       "file": "banner-2.webp",
       "real": false,
       "alt": {
-        "vi": "Hình minh họa: xe đầu kéo Pega Express tại cảng, phía sau là tàu container và máy bay",
-        "en": "Illustration: a Pega Express truck at the port with a container ship and a plane behind"
+        "vi": "Xe đầu kéo Pega Express tại cảng, phía sau là tàu container và máy bay",
+        "en": "A Pega Express truck at the port with a container ship and a plane behind"
       }
     },
     {
@@ -60,8 +60,8 @@
       "file": "pegaairline.webp",
       "real": false,
       "alt": {
-        "vi": "Hình minh họa: xe đầu kéo Pega Express tại cảng, phía sau là tàu container và máy bay",
-        "en": "Illustration: a Pega Express truck at the port with a container ship and a plane behind"
+        "vi": "Xe đầu kéo Pega Express tại cảng, phía sau là tàu container và máy bay",
+        "en": "A Pega Express truck at the port with a container ship and a plane behind"
       }
     }
   ],

@@ -32,7 +32,7 @@ export function toImage(m: MediaItem, locale: AppLocale): ResponsiveImageData {
     height: m.height,
     widths: m.widths,
     blurDataURL: m.blurDataURL,
-    // alt: m?.alt[locale],
+    alt: m.alt[locale],
     real: m.real,
   };
 }

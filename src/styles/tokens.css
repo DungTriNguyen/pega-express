@@ -63,9 +63,11 @@
   --c-danger: #b3261e;
 
   /* ---------- Tầng 3: component ---------- */
-  --button-primary-bg: var(--orange-700);
-  --button-primary-bg-hover: var(--orange-800);
-  --button-primary-fg: var(--white);
+  /* Nút chính dùng đúng cam thương hiệu #EB6224 + chữ than đậm (5,45:1, đạt AA).
+     Chữ trắng trên #EB6224 chỉ 3,3:1 nên không dùng. */
+  --button-primary-bg: var(--orange-500);
+  --button-primary-bg-hover: var(--orange-600); /* chữ than 4,55:1 */
+  --button-primary-fg: var(--charcoal-950);
   --card-bg: var(--c-surface);
   --route-line: var(--orange-500);
   --label-paper: var(--white);
@@ -93,8 +95,8 @@
   --c-warning: #ffc94d;
   --c-danger: #ff8a80;
 
-  --button-primary-bg: var(--orange-400);
-  --button-primary-bg-hover: var(--orange-300);
+  --button-primary-bg: var(--orange-500);
+  --button-primary-bg-hover: var(--orange-400);
   --button-primary-fg: var(--charcoal-950);
   --card-bg: var(--c-surface);
   --route-line: var(--orange-400);

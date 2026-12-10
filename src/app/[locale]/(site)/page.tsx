@@ -5,7 +5,7 @@ import { ArrowRight, Globe, MessageCircle, Package, Phone, Snowflake, Truck, Zap
 import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
 import { getRepositories } from "@/data";
-import { site, zaloUrl } from "@/shared/config/site";
+import { messengerUrl, site, zaloUrl } from "@/shared/config/site";
 import { Section, FaqList, JsonLd, buttonClass } from "@/shared/ui";
 import { Hero, TrustBar, ProcessSteps, CapabilityGallery, FinalCta } from "@/shared/sections";
 import { buildMetadata, faqSchema } from "@/shared/lib/seo";
@@ -15,6 +15,7 @@ import { QuoteCalculator } from "@/features/quote";
 import { TrackingForm } from "@/features/tracking";
 import { TestimonialsCarousel } from "@/features/testimonials";
 import { TrackedAnchor } from "@/features/analytics";
+import { PriceContact } from "@/features/price-contact";
 import { loadImages, loadQuoteData } from "./_lib/page-data";
 
 type Props = { params: Promise<{ locale: AppLocale }> };
@@ -112,6 +113,7 @@ export default async function HomePage({ params }: Props) {
       >
         <DeparturesBoard rows={boardRows} locale={locale} demo={pricing.demo} />
         <p className="mt-4 text-sm text-muted">{t("routes.priceNotice")}</p>
+        <PriceContact zaloUrl={zalo} messengerUrl={messengerUrl()} location="home_routes" />
       </Section>
 
       <Section
