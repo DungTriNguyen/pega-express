@@ -90,7 +90,27 @@ export function Eyebrow({ children, inverse }: { children: ReactNode; inverse?: 
         inverse ? "text-orange-300" : "text-brand-strong",
       )}
     >
-      <span aria-hidden className="inline-block h-px w-6 bg-current" />
+      {/* Logo Pegasus thay gạch ngang: thân trắng trên nền tối, thân charcoal trên nền sáng (đổi theo theme) */}
+      <span aria-hidden className="inline-flex h-5 shrink-0 items-center">
+        {/* eslint-disable @next/next/no-img-element -- icon tĩnh rất nhỏ */}
+        {!inverse && (
+          <img
+            src="/brand/pegasus-mark-dark.webp"
+            alt=""
+            width={120}
+            height={84}
+            className="h-full w-auto dark:hidden"
+          />
+        )}
+        <img
+          src="/brand/pegasus-mark-white.webp"
+          alt=""
+          width={120}
+          height={84}
+          className={cn("h-full w-auto", !inverse && "hidden dark:block")}
+        />
+        {/* eslint-enable @next/next/no-img-element */}
+      </span>
       {children}
     </p>
   );

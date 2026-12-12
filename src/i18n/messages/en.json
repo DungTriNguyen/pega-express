@@ -50,8 +50,9 @@
   },
   "hero": {
     "eyebrow": "Pega Express – Local expertise, global connections",
-    "title": "International Shipping from Ho Chi Minh City – Fast, Safe and Affordable",
-    "subtitle": "Dedicated routes to the US, Australia, Canada, Europe, the UK, Japan, South Korea, Taiwan, China and many other destinations.\nWe offer door pickup, professional packing and shipment tracking from Vietnam to the recipient.",
+    "title": "International Shipping\nFast, Safe\nand Affordable",
+    "subtitle": "Dedicated routes from Ho Chi Minh City to the US, Australia, Canada, Europe, the UK, Japan, South Korea, Taiwan, China and many other destinations.",
+    "highlights": ["Door-to-door pickup", "Professional packing", "Tracking all the way to the recipient"],
     "primaryCta": "See prices",
     "secondaryCta": "Chat on Zalo",
     "photoCaption": "Real photo: Pega Express shipments at the airport cargo terminal",

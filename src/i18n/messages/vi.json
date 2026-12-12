@@ -50,8 +50,9 @@
   },
   "hero": {
     "eyebrow": "Pega Express – Am hiểu địa phương, kết nối toàn cầu",
-    "title": "Gửi Hàng Quốc Tế Từ TP.HCM – Nhanh Chóng, An Toàn, Tiết Kiệm",
-    "subtitle": "Chuyên tuyến Mỹ, Úc, Canada, Châu Âu, Anh Quốc, Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc và nhiều quốc gia khác.\nHỗ trợ lấy hàng tận nơi, đóng gói chuyên nghiệp, theo dõi hành trình minh bạch từ Việt Nam đến tay người nhận.",
+    "title": "Gửi Hàng Quốc Tế\nNhanh Chóng, An Toàn,\nTiết Kiệm",
+    "subtitle": "Chuyên tuyến từ TP.HCM đi Mỹ, Úc, Canada, Châu Âu, Anh Quốc, Nhật Bản, Hàn Quốc, Đài Loan, Trung Quốc và nhiều quốc gia khác.",
+    "highlights": ["Lấy hàng tận nơi", "Đóng gói chuyên nghiệp", "Theo dõi hành trình đến tay người nhận"],
     "primaryCta": "Xem giá ngay",
     "secondaryCta": "Chat Zalo",
     "photoCaption": "Ảnh thật: hàng của Pega Express tại nhà ga hàng hóa sân bay",

@@ -69,6 +69,7 @@ export default async function HomePage({ params }: Props) {
         eyebrow={t("hero.eyebrow")}
         title={t("hero.title")}
         subtitle={t("hero.subtitle")}
+        highlights={t.raw("hero.highlights") as string[]}
         // caption={t("hero.photoCaption")}
         image={heroImage}
         routeMap={<RouteMap destinations={destinations} className="h-[22rem] w-full sm:h-[28rem] lg:h-[34rem]" />}
